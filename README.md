@@ -5,3 +5,5 @@ I'm building **[Logikos Nexus](https://github.com/marmigrace/logikos)**, an AI-n
 - **Where it is:** design stage. Nothing is released or for sale yet. AI capabilities arrive in stages, starting with Discover.
 - **What I'd love:** short chats with architects and data and delivery leads about how you keep models, interfaces and decisions current.
 - **Start here:** the [logikos](https://github.com/marmigrace/logikos) repo. Open an issue titled "Conversation" to say hello.
+
+**Find me on:** [LinkedIn](https://www.linkedin.com/in/marmirichardson/)
