@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, Newcastle NSW: integration, architecture and AI. Building Logikos Nexus, with AI at the heart and every result that matters checked by code. Three public projects in sequence: learn (visual-notes), standardise (engineering-standards), build (logikos).">
+  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, Newcastle NSW: platform architect by day. On the side, building Logikos Nexus, with AI checked by code. Three side projects in sequence: learn (visual-notes), standardise (engineering-standards), build (logikos).">
 </picture>
 
 ## Hi, I'm Marmi 👋
 
-I've spent 20+ years getting systems that were never meant to meet to talk to each other: trains, banks and government. These days I'm an enterprise and cloud architect in Newcastle (Newy), NSW, building **[Logikos Nexus](https://github.com/marmigrace/logikos)** on the side.
+I've spent 20+ years getting systems that were never meant to meet to talk to each other: trains, banks and government. These days I'm a **platform architect** in Newcastle (Newy), NSW, shaping cloud, integration and AI platforms. Outside work, my hobby project is **[Logikos Nexus](https://github.com/marmigrace/logikos)**.
 
-## Things I've built
+## Side projects I've built
 
 <table>
   <tr>
@@ -31,16 +31,16 @@ I've spent 20+ years getting systems that were never meant to meet to talk to ea
       <a href="https://github.com/marmigrace/logikos">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-logikos-dark.svg">
-          <img src="assets/card-logikos-light.svg" width="100%" alt="Logikos Nexus: AI-native architecture, data and delivery platform, design stage">
+          <img src="assets/card-logikos-light.svg" width="100%" alt="Logikos Nexus: side project, an AI-native architecture and data platform, design stage">
         </picture>
       </a>
     </td>
   </tr>
 </table>
 
-The three fit together: I learn a framework in the open, write down what works as a standard, and build on that standard.
+These are personal projects, built in my own time. The three fit together: I learn a framework in the open, write down what works as a standard, and build on that standard.
 
-- **[logikos](https://github.com/marmigrace/logikos)**: product design for an AI-native architecture platform. Five product families, 25 capabilities and a first offering, with every pass or fail decided by deterministic code.
+- **[logikos](https://github.com/marmigrace/logikos)** (hobby): product design for an AI-native architecture platform. Five product families, 25 capabilities and a first offering, with every pass or fail decided by deterministic code.
 - **[engineering-standards](https://github.com/marmigrace/engineering-standards)**: a cross-discipline repository baseline (FDE, AI, cloud, security), every source public and cited. Its own checker (`python3 scripts/check.py`, with unit tests) runs in CI on every push, and you can start a new repo from it as a template.
 - **[visual-notes](https://github.com/marmigrace/visual-notes)**: 145+ hand-drawn one-page notes on TOGAF 10, FinOps and PRINCE2 7.
 
@@ -49,13 +49,14 @@ The three fit together: I learn a framework in the open, write down what works a
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career path along one line: rail, trains that talk to the cloud; payments, Australia's real-time NPP; government, justice cloud roadmaps; cloud, Azure, IaC, DevSecOps and FinOps; now, Logikos Nexus.">
+  <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.">
 </picture>
 
 - **Trains that talk to the cloud.** Integration architecture for big public rail programs, including Melbourne's High Capacity Metro Trains and Queensland's new trains, plus telemetry from doors, HVAC and traction feeding predictive maintenance.
 - **Money that moves in seconds.** Built integrations behind Australia's New Payments Platform (NPP), which runs 24/7 for 60+ financial institutions.
 - **Government, modernised.** Cloud migration roadmaps for state justice agencies.
-- **Now:** Azure landing zones, API-first integration, policy as code, DevSecOps and FinOps.
+- **Enterprise integration.** Led a 240+ integration modernisation to Azure Integration Services, a 20-person team and an integration centre of excellence.
+- **Now: platform architect.** Platform strategy, standards and guardrails across cloud, engineering, integration and AI, with security, resilience and FinOps built in.
 
 ## Off the clock
 
