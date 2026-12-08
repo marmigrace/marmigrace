@@ -1,17 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, Sydney: architecture, data and AI. Building Logikos Nexus, with AI at the heart and every result that matters checked by code. Three public projects in sequence: learn (visual-notes), standardise (engineering-standards), build (logikos).">
+  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, Newcastle NSW: integration, architecture and AI. Building Logikos Nexus, with AI at the heart and every result that matters checked by code. Three public projects in sequence: learn (visual-notes), standardise (engineering-standards), build (logikos).">
 </picture>
 
 ## Hi, I'm Marmi 👋
 
-I'm building **[Logikos Nexus](https://github.com/marmigrace/logikos)**, an AI-native platform for enterprise architecture, data and engineering. AI agents, knowledge and orchestration sit at the heart of it. Every result that matters is checked by deterministic code, so it never rests on a model being right, and the AI providers stay swappable. People sign off every important step.
+I've spent 20+ years getting systems that were never meant to meet to talk to each other: trains, banks and government. These days I'm an enterprise and cloud architect in Newcastle (Newy), NSW, building **[Logikos Nexus](https://github.com/marmigrace/logikos)** on the side.
 
-- **Where it is:** design stage. Nothing is released or for sale yet. AI capabilities arrive in stages, starting with Discover.
-- **What I'd love:** short chats with architects and data and delivery leads about how you keep models, interfaces and decisions current.
-- **Start here:** the [logikos](https://github.com/marmigrace/logikos) repo. Open an issue titled "Conversation" to say hello.
-
-## What I'm working on
+## Things I've built
 
 <table>
   <tr>
@@ -42,13 +38,31 @@ I'm building **[Logikos Nexus](https://github.com/marmigrace/logikos)**, an AI-n
   </tr>
 </table>
 
-The three fit together: I learn a framework in the open, write down what works as a standard with sources, and build on that standard.
+The three fit together: I learn a framework in the open, write down what works as a standard, and build on that standard.
 
-## How I work
+- **[logikos](https://github.com/marmigrace/logikos)**: product design for an AI-native architecture platform. Five product families, 25 capabilities and a first offering, with every pass or fail decided by deterministic code.
+- **[engineering-standards](https://github.com/marmigrace/engineering-standards)**: a cross-discipline repository baseline (FDE, AI, cloud, security), every source public and cited. Its own checker (`python3 scripts/check.py`, with unit tests) runs in CI on every push, and you can start a new repo from it as a template.
+- **[visual-notes](https://github.com/marmigrace/visual-notes)**: 145+ hand-drawn one-page notes on TOGAF 10, FinOps and PRINCE2 7.
 
-- **Plain code decides, AI does the heavy lifting.** If a script, schema or rule does a job reliably, I use it.
-- **Evidence, not assertions.** Results come with the commands, versions and outputs that produced them.
-- **People sign off.** Nothing is accepted, merged or shipped automatically.
+
+## The career, speed-run 🚆💳🏛️
+
+- **Trains that talk to the cloud.** Integration architecture for big public rail programs, including Melbourne's High Capacity Metro Trains and Queensland's new trains, plus telemetry from doors, HVAC and traction feeding predictive maintenance.
+- **Money that moves in seconds.** Built integrations behind Australia's New Payments Platform (NPP), which runs 24/7 for 60+ financial institutions.
+- **Government, modernised.** Cloud migration roadmaps for state justice agencies.
+- **Now:** Azure landing zones, API-first integration, policy as code, DevSecOps and FinOps.
+
+## Off the clock
+
+- 🧱 **Lego collector.** Architecture is just Lego with more meetings.
+- 🐶 **Obie and Yuki**, my two dachshunds, run code review. Approval is never guaranteed.
+- ⛳ **Learning golf.** Like architecture, it's mostly recovering gracefully from where the last decision landed.
+- 🌊 **Newcastle by choice.** My daughter came here to study, we followed, loved it, and I found local work.
+- 🎓 **Recovering from a certification frenzy.** TOGAF, FinOps and PRINCE2 produced 145+ hand-drawn pages of [visual notes](https://github.com/marmigrace/visual-notes).
+
+**House rule:** if a script can decide it, the model doesn't get a vote. 🧮
+
+💬 Ask me about integration, architecture as code, Azure, or why your diagram is lying to you.
 
 ## Find me
 
