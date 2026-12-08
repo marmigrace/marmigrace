@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+<title id="title">Career path</title>
+<desc id="desc">Twenty-plus years along one line: rail (trains that talk to the cloud), payments (Australia's real-time New Payments Platform), government (justice cloud roadmaps), cloud (Azure, infrastructure as code, DevSecOps, FinOps), and now Logikos Nexus.</desc>
+<rect width="1200" height="250" rx="20" fill="#0D1620"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="2" fill="#6CB4DE">20+ YEARS, ONE THREAD: MAKE SYSTEMS TALK, THEN PROVE IT</text>
+<path d="M130 112H1070" stroke="#2A3D50" stroke-width="10" stroke-linecap="round"/>
+<path d="M140 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M164 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M188 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M212 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M236 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M260 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M284 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M308 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M332 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M356 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M380 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M404 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M428 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M452 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M476 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M500 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M524 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M548 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M572 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M596 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M620 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M644 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M668 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M692 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M716 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M740 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M764 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M788 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M812 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M836 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M860 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M884 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M908 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M932 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M956 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M980 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M1004 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M1028 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M1052 102V122" stroke="#2A3D50" stroke-width="3"/>
+<path d="M130 112H1070" stroke="#6CB4DE" stroke-width="3" stroke-dasharray="2 0"/>
+<circle cx="130" cy="112" r="16" fill="#132231" stroke="#6CB4DE" stroke-width="4"/>
+<circle cx="130" cy="112" r="6" fill="#6CB4DE"/>
+<text x="130" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#6CB4DE">RAIL</text>
+<text x="130" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Trains that talk</text>
+<text x="130" y="220" text-anchor="middle" font-size="18" fill="#9AA8B5">to the cloud</text>
+<circle cx="365" cy="112" r="16" fill="#132231" stroke="#6CB4DE" stroke-width="4"/>
+<circle cx="365" cy="112" r="6" fill="#6CB4DE"/>
+<text x="365" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#6CB4DE">PAYMENTS</text>
+<text x="365" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Real-time money</text>
+<text x="365" y="220" text-anchor="middle" font-size="18" fill="#9AA8B5">NPP, 24/7</text>
+<circle cx="600" cy="112" r="16" fill="#132231" stroke="#6CB4DE" stroke-width="4"/>
+<circle cx="600" cy="112" r="6" fill="#6CB4DE"/>
+<text x="600" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#6CB4DE">GOVERNMENT</text>
+<text x="600" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Justice systems</text>
+<text x="600" y="220" text-anchor="middle" font-size="18" fill="#9AA8B5">cloud roadmaps</text>
+<circle cx="835" cy="112" r="16" fill="#132231" stroke="#6CB4DE" stroke-width="4"/>
+<circle cx="835" cy="112" r="6" fill="#6CB4DE"/>
+<text x="835" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#6CB4DE">CLOUD</text>
+<text x="835" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Azure, IaC,</text>
+<text x="835" y="220" text-anchor="middle" font-size="18" fill="#9AA8B5">DevSecOps, FinOps</text>
+<circle cx="1070" cy="112" r="16" fill="#132231" stroke="#5CC497" stroke-width="4"/>
+<circle cx="1070" cy="112" r="6" fill="#5CC497"/>
+<text x="1070" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#5CC497">NOW</text>
+<text x="1070" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Logikos Nexus</text>
+<text x="1070" y="220" text-anchor="middle" font-size="18" fill="#9AA8B5">AI, checked by code</text>
+</g>
+</svg>
