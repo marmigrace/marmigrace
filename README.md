@@ -15,7 +15,7 @@ I've spent 20+ years getting systems that were never meant to meet to talk to ea
       <a href="https://github.com/marmigrace/visual-notes">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-visual-notes-dark.svg">
-          <img src="assets/card-visual-notes-light.svg" width="100%" alt="Visual Notes: hand-drawn one-page notes on TOGAF, FinOps, PRINCE2 and more">
+          <img src="assets/card-visual-notes-light.svg" width="100%" alt="Visual Notes: AI-generated study notes on TOGAF, FinOps, PRINCE2 and more, a Gemini experiment">
         </picture>
       </a>
     </td>
@@ -42,7 +42,7 @@ These are personal projects, built in my own time. The three fit together: I lea
 
 - **[logikos](https://github.com/marmigrace/logikos)** (hobby): product design for an AI-native architecture platform. Five product families, 25 capabilities and a first offering, with every pass or fail decided by deterministic code.
 - **[engineering-standards](https://github.com/marmigrace/engineering-standards)**: a cross-discipline repository baseline (FDE, AI, cloud, security), every source public and cited. Its own checker (`python3 scripts/check.py`, with unit tests) runs in CI on every push, and you can start a new repo from it as a template.
-- **[visual-notes](https://github.com/marmigrace/visual-notes)**: 145+ hand-drawn one-page notes on TOGAF 10, FinOps and PRINCE2 7.
+- **[visual-notes](https://github.com/marmigrace/visual-notes)**: 145+ AI-generated one-page study notes on TOGAF 10, FinOps and PRINCE2 7, an experiment with Gemini image generation.
 
 
 ## The career, speed-run 🚆💳🏛️
@@ -69,7 +69,7 @@ These are personal projects, built in my own time. The three fit together: I lea
 - 🐶 **Obie and Yuki**, my two dachshunds, run code review. Approval is never guaranteed.
 - ⛳ **Learning golf.** Like architecture, it's mostly recovering gracefully from where the last decision landed.
 - 🌊 **Newcastle by choice.** My daughter came here to study, we followed, loved it, and I found local work.
-- 🎓 **Recovering from a certification frenzy.** TOGAF, FinOps and PRINCE2 produced 145+ hand-drawn pages of [visual notes](https://github.com/marmigrace/visual-notes).
+- 🎓 **Recovering from a certification frenzy.** TOGAF, FinOps and PRINCE2 turned into 145+ [visual study notes](https://github.com/marmigrace/visual-notes), my playground for testing what Gemini image generation can do.
 
 **House rule:** if a script can decide it, the model doesn't get a vote. 🧮
 
