@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Marmi Richardson</title>
+<desc id="desc">Marmi Richardson, Newcastle NSW: platform architect by day. On the side, building Logikos Nexus, with AI checked by code. Three public projects in sequence: learn (visual-notes), standardise (engineering-standards), build (logikos).</desc>
+<rect width="1200" height="360" rx="20" fill="#F5F7F9"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="64" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="2" fill="#2B6A8F">PLATFORM ARCHITECT · CLOUD · INTEGRATION · NEWCASTLE</text>
+<text x="62" y="168" font-size="66" font-weight="700" letter-spacing="-2" fill="#14202B">Marmi Richardson</text>
+<text x="64" y="220" font-size="25" fill="#5B6773">Platform architect by day. On the side, I</text>
+<text x="64" y="254" font-size="25" fill="#5B6773">build Logikos Nexus, AI checked by code.</text>
+<text x="64" y="308" font-size="19" fill="#5B6773">Learn in the open  ·  write it down as a standard  ·  build on it</text>
+<text x="806" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#5B6773">SIDE PROJECTS</text>
+<rect x="806" y="66" width="330" height="72" rx="14" fill="#FFFFFF" stroke="#D9DEE3" stroke-width="1.5"/>
+<circle cx="840" cy="102" r="14" fill="#2B6A8F"/>
+<text x="840" y="108" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+<text x="870" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#2B6A8F">LEARN</text>
+<text x="870" y="122" font-size="20" font-weight="600" fill="#14202B">visual-notes</text>
+<path d="M840 138V156" stroke="#5B6773" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="806" y="156" width="330" height="72" rx="14" fill="#FFFFFF" stroke="#D9DEE3" stroke-width="1.5"/>
+<circle cx="840" cy="192" r="14" fill="#2B6A8F"/>
+<text x="840" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+<text x="870" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#2B6A8F">STANDARDISE</text>
+<text x="870" y="212" font-size="20" font-weight="600" fill="#14202B">engineering-standards</text>
+<path d="M840 228V246" stroke="#5B6773" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="806" y="246" width="330" height="72" rx="14" fill="#E2F2EA" stroke="#2E7D5B" stroke-width="1.5"/>
+<circle cx="840" cy="282" r="14" fill="#2E7D5B"/>
+<text x="840" y="288" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+<text x="870" y="277" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#2E7D5B">BUILD</text>
+<text x="870" y="302" font-size="20" font-weight="600" fill="#14202B">logikos</text>
+</g>
+</svg>
