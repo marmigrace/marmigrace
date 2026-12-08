@@ -5,7 +5,7 @@
 
 ## Hi, I'm Marmi 👋
 
-I've spent 20+ years getting systems that were never meant to meet to talk to each other: trains, banks and government. These days I'm a **platform architect** in Newcastle (Newy), NSW, shaping cloud, integration and AI platforms. Outside work, my hobby project is **[Logikos Nexus](https://github.com/marmigrace/logikos)**.
+I've spent 20+ years getting systems that were never meant to talk to each other: trains, banks and government. These days I'm a **platform architect** in Newcastle (Newy), NSW, shaping cloud, integration and AI platforms. Outside work, my hobby project is **[Logikos Nexus](https://github.com/marmigrace/logikos)**.
 
 ## Side projects I've built
 
