@@ -69,7 +69,7 @@ These are personal projects, built in my own time. The three fit together: I lea
 - 🐶 **Obie and Yuki**, my two dachshunds, run code review. Approval is never guaranteed.
 - ⛳ **Learning golf.** Like architecture, it's mostly recovering gracefully from where the last decision landed.
 - 🌊 **Newcastle by choice.** My daughter came here to study, we followed, loved it, and I found local work.
-- 🎓 **Recovering from a certification frenzy.** TOGAF, FinOps and PRINCE2 turned into 145+ [visual study notes](https://github.com/marmigrace/visual-notes), my playground for testing what Gemini image generation can do.
+- 🎓 **Recovering from a certification frenzy.** TOGAF, FinOps and PRINCE2 turned into 145+ [visual study notes](https://github.com/marmigrace/visual-notes), my playground for testing what Gemini can do (it also made me TOGAF and PRINCE2 study podcasts).
 
 **House rule:** if a script can decide it, the model doesn't get a vote. 🧮
 
