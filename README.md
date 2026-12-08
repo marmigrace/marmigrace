@@ -47,12 +47,22 @@ The three fit together: I learn a framework in the open, write down what works a
 
 ## The career, speed-run 🚆💳🏛️
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
+  <img src="assets/career-light.svg" width="100%" alt="Career path along one line: rail, trains that talk to the cloud; payments, Australia's real-time NPP; government, justice cloud roadmaps; cloud, Azure, IaC, DevSecOps and FinOps; now, Logikos Nexus.">
+</picture>
+
 - **Trains that talk to the cloud.** Integration architecture for big public rail programs, including Melbourne's High Capacity Metro Trains and Queensland's new trains, plus telemetry from doors, HVAC and traction feeding predictive maintenance.
 - **Money that moves in seconds.** Built integrations behind Australia's New Payments Platform (NPP), which runs 24/7 for 60+ financial institutions.
 - **Government, modernised.** Cloud migration roadmaps for state justice agencies.
 - **Now:** Azure landing zones, API-first integration, policy as code, DevSecOps and FinOps.
 
 ## Off the clock
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/off-the-clock-dark.svg">
+  <img src="assets/off-the-clock-light.svg" width="100%" alt="Five illustrated tiles: a Lego brick, two dachshunds named Obie and Yuki, a golf flag, the Newcastle coastline with Nobbys lighthouse, and a stack of certificates.">
+</picture>
 
 - 🧱 **Lego collector.** Architecture is just Lego with more meetings.
 - 🐶 **Obie and Yuki**, my two dachshunds, run code review. Approval is never guaranteed.
