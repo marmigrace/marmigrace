@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+<title id="title">Career path</title>
+<desc id="desc">Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time New Payments Platform; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.</desc>
+<rect width="1200" height="250" rx="20" fill="#F5F7F9"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="2" fill="#2B6A8F">20+ YEARS: INTEGRATION → CLOUD → PLATFORM ARCHITECTURE</text>
+<path d="M112 112H1087" stroke="#D9DEE3" stroke-width="10" stroke-linecap="round"/>
+<path d="M122 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M146 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M170 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M194 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M218 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M242 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M266 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M290 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M314 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M338 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M362 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M386 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M410 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M434 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M458 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M482 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M506 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M530 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M554 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M578 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M602 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M626 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M650 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M674 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M698 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M722 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M746 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M770 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M794 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M818 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M842 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M866 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M890 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M914 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M938 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M962 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M986 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M1010 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M1034 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M1058 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M1082 102V122" stroke="#D9DEE3" stroke-width="3"/>
+<path d="M112 112H1087" stroke="#2B6A8F" stroke-width="3" stroke-dasharray="2 0"/>
+<circle cx="112" cy="112" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/>
+<circle cx="112" cy="112" r="6" fill="#2B6A8F"/>
+<text x="112" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#2B6A8F">2009 · RAIL</text>
+<text x="112" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Integration dev</text>
+<text x="112" y="220" text-anchor="middle" font-size="18" fill="#5B6773">fleet maintenance</text>
+<circle cx="307" cy="112" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/>
+<circle cx="307" cy="112" r="6" fill="#2B6A8F"/>
+<text x="307" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#2B6A8F">2016 · PAYMENTS</text>
+<text x="307" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Real-time money</text>
+<text x="307" y="220" text-anchor="middle" font-size="18" fill="#5B6773">NPP, 24/7</text>
+<circle cx="502" cy="112" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/>
+<circle cx="502" cy="112" r="6" fill="#2B6A8F"/>
+<text x="502" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#2B6A8F">2018 · GOVT</text>
+<text x="502" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Justice systems</text>
+<text x="502" y="220" text-anchor="middle" font-size="18" fill="#5B6773">integration roadmaps</text>
+<circle cx="697" cy="112" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/>
+<circle cx="697" cy="112" r="6" fill="#2B6A8F"/>
+<text x="697" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#2B6A8F">2018 · RAIL + IoT</text>
+<text x="697" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Trains that talk</text>
+<text x="697" y="220" text-anchor="middle" font-size="18" fill="#5B6773">to the cloud</text>
+<circle cx="892" cy="112" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/>
+<circle cx="892" cy="112" r="6" fill="#2B6A8F"/>
+<text x="892" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#2B6A8F">2022 · ENTERPRISE</text>
+<text x="892" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Integration lead</text>
+<text x="892" y="220" text-anchor="middle" font-size="18" fill="#5B6773">240+ integrations</text>
+<circle cx="1087" cy="112" r="16" fill="#FFFFFF" stroke="#2E7D5B" stroke-width="4"/>
+<circle cx="1087" cy="112" r="6" fill="#2E7D5B"/>
+<text x="1087" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#2E7D5B">NOW</text>
+<text x="1087" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Platform Architect</text>
+<text x="1087" y="220" text-anchor="middle" font-size="18" fill="#5B6773">cloud, integration, AI</text>
+</g>
+</svg>
