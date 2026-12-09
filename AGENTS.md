@@ -11,4 +11,24 @@ Read [Start here](https://marmigrace.github.io/engineering-standards/start-here/
 3. Follow [naming](https://marmigrace.github.io/engineering-standards/delivery/naming-and-versioning/) and the [language profiles](https://marmigrace.github.io/engineering-standards/delivery/language-profiles/) for the files in this repository.
 4. Run the baseline check before you push. This repository has no single check command yet (baseline BL-04). Until it does, run `python3 <engineering-standards>/scripts/baseline_report.py --path . --tiers core` from a clone of engineering-standards. CI runs the same baseline check on every pull request.
 5. Open a draft PR into the default branch, fill in the template and add one `Closes #n` line per issue. Never merge your own PR.
-6. **Skills.** The shared [skill groups](https://marmigrace.github.io/engineering-standards/ai/shared-skills/) for this repository's type are turned on in `.claude/settings.json`. Install them once per clone.
+6. Skills. The shared [skill groups](https://marmigrace.github.io/engineering-standards/ai/shared-skills/) for this repository's type are turned on in `.claude/settings.json`. Install them once per clone.
+
+## Project facts
+
+- Repository type and level: Documentation or notes, level 1 (Standard shell). See [repository structure](https://marmigrace.github.io/engineering-standards/delivery/repository-structure/).
+
+## Commands
+
+- Setup: none
+- Check: `python3 scripts/check.py` (everything that runs offline; CI adds the baseline check)
+- Test: none: profile README only
+
+## Do not touch without approval
+
+Ask a person before changing these, even when the issue seems to need it:
+
+- CI and deploy workflows (`.github/workflows/`)
+- Authentication, authorisation, cryptography, identity and network policy, wherever they appear
+- Generated or vendored files
+
+Add no new third-party dependency without approval.
