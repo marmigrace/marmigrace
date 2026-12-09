@@ -3,9 +3,15 @@
   <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, Newcastle NSW: professional untangler of things that weren't supposed to talk by day. On the side, building Logikos Nexus, with AI checked by code. Three side projects in sequence: learn (visual-notes), standardise (engineering-standards), build (logikos).">
 </picture>
 
-## Hi, I'm Marmi 👋
+# Hi, I'm Marmi 👋
 
-I've spent 20+ years connecting systems that were never meant to talk to each other across trains, banks, and government. These days I'm a **professional untangler of things that weren't supposed to talk** in Newcastle (Newy), NSW, shaping cloud, integration, and AI platforms. Outside work, I'm building **[Logikos Nexus](https://github.com/marmigrace/logikos)**.
+**Status:** Active.
+
+I've spent 20+ years connecting systems that were never meant to talk to each other across trains, banks and government. These days I'm a **professional untangler of things that weren't supposed to talk** in Newcastle (Newy), NSW, shaping cloud, integration and AI platforms. Outside work, I'm building **[Logikos Nexus](https://github.com/marmigrace/logikos)**.
+
+## Start here
+
+Start with the side projects below. Each card links to its repository.
 
 ## Side projects I've built
 
@@ -38,11 +44,11 @@ I've spent 20+ years connecting systems that were never meant to talk to each ot
   </tr>
 </table>
 
-These are personal projects built in my own time. They follow a simple loop: **learn** a framework in the open, **standardise** what works, and **build** on that baseline.
+These are personal projects built in my own time. They follow a simple loop: **learn** a framework in the open, **standardise** what works and **build** on that baseline.
 
-- **[visual-notes](https://github.com/marmigrace/visual-notes)** *(Learn)*: 145+ AI-generated one-page study notes on TOGAF 10, FinOps, and PRINCE2 7, built as an experiment with Gemini image generation.
-- **[engineering-standards](https://github.com/marmigrace/engineering-standards)** *(Standardise)*: A cross-discipline repository baseline (FDE, AI, cloud, security) with every source public and cited. Includes a deterministic checker (`python3 scripts/check.py` with unit tests) that runs in CI on every push, ready to use as a repo template.
-- **[logikos](https://github.com/marmigrace/logikos)** *(Build)*: Hobby product design for an AI-native architecture platform spanning five product families and 25 capabilities, where every pass or fail is decided by deterministic code.
+- [visual-notes](https://github.com/marmigrace/visual-notes) is the Learn project: 145+ AI-generated one-page study notes on TOGAF 10, FinOps and PRINCE2 7, built as an experiment with Gemini image generation.
+- [engineering-standards](https://github.com/marmigrace/engineering-standards) is the Standardise project, a cross-discipline repository baseline (FDE, AI, cloud and security) with every source public and cited. It includes a deterministic checker (`python3 scripts/check.py` with unit tests) that runs in CI on every push, and it's ready to use as a repo template.
+- [logikos](https://github.com/marmigrace/logikos) is the Build project, a hobby product design for an AI-native architecture platform spanning five product families and 25 capabilities. Deterministic code decides every pass or fail.
 
 ## The career, speed-run 🚆💳🏛️
 
@@ -50,3 +56,13 @@ These are personal projects built in my own time. They follow a simple loop: **l
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
   <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.">
 </picture>
+
+## Contributing
+
+This is a profile repository and I maintain it alone. Changes start as an issue raised through intake, and a pull request then closes that issue. [AGENTS.md](AGENTS.md) has the steps. There is no single check command yet. CI runs the baseline check on every pull request.
+
+To report a security problem, see [SECURITY.md](SECURITY.md).
+
+## Licence
+
+No licence is granted. All rights reserved.
