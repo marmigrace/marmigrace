@@ -1,6 +1,6 @@
 # Obie and Yuki, illustrated
 
-Marmi chose both (12 December 2026). The watercolour sits under Off the clock and the sticker under Get in touch.
+In both images Yuki (cream with red speckles) is on the left and Obie (black and tan) is on the right. Marmi chose both (12 December 2026). The watercolour sits under Off the clock and the sticker under Get in touch.
 
 | File | Style | Size |
 |---|---|---|
