@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, platform architect in Newcastle NSW. I untangle systems that weren't meant to talk and turn them into platforms you can prove. A tangle of connected systems becomes intent, code and proof, and then a person signs.">
+  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, systems architect in Newcastle NSW, who turns diagrams into code. I untangle systems that weren't meant to talk and turn them into platforms you can prove. A tangle of connected systems becomes intent, code and proof, and then a person signs.">
 </picture>
 
 # Hi, I'm Marmi 👋
 
-*Platform architect by day. Professional untangler of systems that were never properly introduced.*
+*Systems architect who turns diagrams into code. Also a professional untangler of systems that were never properly introduced.*
 
 **Status:** Active, and mildly over-caffeinated.
 
@@ -52,10 +52,10 @@ They follow a loop I didn't plan but now pretend I did: **learn** in the open, *
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.">
+  <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now systems architect across cloud, integration and AI.">
 </picture>
 
-I started in 2009 as an integration developer on rail fleet maintenance. In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I'm a platform architect across cloud, integration and AI. Along the way I learnt that every integration is easy until the second system joins.
+I started in 2009 as an integration developer on rail fleet maintenance. In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I'm a systems architect across cloud, integration and AI. Along the way I learnt that every integration is easy until the second system joins.
 
 ## Certifications
 

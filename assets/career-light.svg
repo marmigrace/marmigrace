@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
 <title id="title">Career path</title>
-<desc id="desc">Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time New Payments Platform; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.</desc>
+<desc id="desc">Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time New Payments Platform; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now systems architect across cloud, integration and AI.</desc>
 <rect width="1200" height="250" rx="20" fill="#F5F7F9"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="2" fill="#2B6A8F">20+ YEARS: INTEGRATION → CLOUD → PLATFORM ARCHITECTURE</text>
+<text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="2" fill="#2B6A8F">20+ YEARS: INTEGRATION → CLOUD → SYSTEMS ARCHITECTURE</text>
 <path d="M112 112H1087" stroke="#D9DEE3" stroke-width="10" stroke-linecap="round"/>
 <path d="M122 102V122" stroke="#D9DEE3" stroke-width="3"/>
 <path d="M146 102V122" stroke="#D9DEE3" stroke-width="3"/>
@@ -75,7 +75,7 @@
 <circle cx="1087" cy="112" r="16" fill="#FFFFFF" stroke="#2E7D5B" stroke-width="4"/>
 <circle cx="1087" cy="112" r="6" fill="#2E7D5B"/>
 <text x="1087" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#2E7D5B">NOW</text>
-<text x="1087" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Platform Architect</text>
+<text x="1087" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#14202B">Systems Architect</text>
 <text x="1087" y="220" text-anchor="middle" font-size="18" fill="#5B6773">cloud, integration, AI</text>
 </g>
 </svg>
