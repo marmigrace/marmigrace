@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, systems architect in Newcastle NSW, who turns diagrams into code. I untangle systems that weren't meant to talk and turn them into platforms you can prove. A tangle of connected systems becomes intent, code and proof, and then a person signs.">
+  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, systems architect in Newcastle NSW, who turns requirements into code. I untangle systems that weren't meant to talk and turn them into platforms you can prove. A tangle of connected systems becomes intent, code and proof, and then a person signs.">
 </picture>
 
 # Hi, I'm Marmi 👋
 
-*Systems architect who turns diagrams into code. Also a professional untangler of systems that were never properly introduced.*
+*Systems architect who turns requirements into code. Also a professional untangler of systems that were never properly introduced.*
 
 **Status:** Active, and mildly over-caffeinated.
 
