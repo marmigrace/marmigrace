@@ -1,54 +1,50 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, Newcastle NSW: professional untangler of things that weren't supposed to talk by day. On the side, building Logikos Nexus, with AI checked by code. Three side projects in sequence: learn (visual-notes), standardise (engineering-standards), build (logikos).">
+  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, platform architect in Newcastle NSW. I untangle systems that weren't meant to talk and turn them into platforms you can prove. A tangle of connected systems becomes intent, code and proof, and then a person signs.">
 </picture>
 
 # Hi, I'm Marmi 👋
 
 **Status:** Active.
 
-I've spent 20+ years connecting systems that were never meant to talk to each other across trains, banks and government. These days I'm a **professional untangler of things that weren't supposed to talk** in Newcastle (Newy), NSW, shaping cloud, integration and AI platforms. Outside work, I'm building **[Logikos Nexus](https://github.com/marmigrace/logikos)**.
+I'm a platform architect in Newcastle (Newy), NSW. I've spent 20+ years connecting systems that were never meant to talk to each other, across trains, banks and government. These days I'm a **professional untangler**: I turn messy technology requirements into platforms that are reusable, governed, testable and measurable.
 
-## Start here
+Everything below is my own work, built in my own time. None of it is my employer's, and none of it speaks for anyone else.
 
-Start with the side projects below. Each card links to its repository.
+**New here?** Start with [Azure Architecture as Code](#start-here-azure-architecture-as-code). It's the project that shows how I work best.
 
-## Side projects I've built
+## How I work
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/marmigrace/visual-notes">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-visual-notes-dark.svg">
-          <img src="assets/card-visual-notes-light.svg" width="100%" alt="Visual Notes: AI-generated study notes on TOGAF, FinOps, PRINCE2 and more, a Gemini experiment">
-        </picture>
-      </a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/marmigrace/engineering-standards">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-engineering-standards-dark.svg">
-          <img src="assets/card-engineering-standards-light.svg" width="100%" alt="Engineering Standards: a cross-discipline repository baseline with sources and a checker">
-        </picture>
-      </a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/marmigrace/logikos">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-logikos-dark.svg">
-          <img src="assets/card-logikos-light.svg" width="100%" alt="Logikos Nexus: side project, an AI-native architecture and data platform, design stage">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+**AI drafts, code decides, a person signs.** An assistant can write the first draft. A check, a test or a deployment decides whether it's right. Then a named person reads it and signs it off.
 
-These are personal projects built in my own time. They follow a simple loop: **learn** a framework in the open, **standardise** what works and **build** on that baseline.
+In practice that means:
 
-- [visual-notes](https://github.com/marmigrace/visual-notes) is the Learn project: 145+ AI-generated one-page study notes on TOGAF 10, FinOps and PRINCE2 7, built as an experiment with Gemini image generation.
-- [engineering-standards](https://github.com/marmigrace/engineering-standards) is the Standardise project, a cross-discipline repository baseline (FDE, AI, cloud and security) with every source public and cited. It includes a deterministic checker (`python3 scripts/check.py` with unit tests) that runs in CI on every push, and it's ready to use as a repo template.
-- [logikos](https://github.com/marmigrace/logikos) is the Build project, a hobby product design for an AI-native architecture platform spanning five product families and 25 capabilities. Deterministic code decides every pass or fail.
+- A design decision is written down with its sources, then turned into code and a check that can fail.
+- Governance runs inside the pipeline, not in a document nobody opens.
+- A claim comes with its evidence. Anything I haven't tested says so.
+
+## Start here: Azure Architecture as Code
+
+**[az-aac](https://github.com/marmigrace/az-aac)** shows platform architecture and continuous assurance. Status: Active, built in phases.
+
+An architecture diagram tells you what should exist. It can't tell you whether the platform you deployed still meets the design.
+
+az-aac joins those steps up for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build), Terraform, checks that test the standard before deployment (Checkov and OPA), and Azure Policy definitions that check it at runtime once an organisation assigns them. A test kit then deploys the pattern to a personal test subscription, reads it back and tears it down.
+
+**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit simulated someone turning it on by hand. Terraform saw the drift and the as-built check failed on `EH-STD-004`. The fix brought both back to green. The run cost an estimated A$1 or less.
+
+**Where it's up to (12 December 2026):** 74 Azure resources mapped, 15 patterns, 11 Terraform modules and 9 resources with a recorded Azure test, per its [coverage page](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md). It is not endorsed by Microsoft and isn't a production-certified platform. The examples haven't been verified end to end, and the README says so.
+
+Start with: [Start here](https://github.com/marmigrace/az-aac/blob/main/START-HERE.md), then [Coverage](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md).
+
+## Other things I've built
+
+They follow a loop: **learn** in the open, **standardise** what works, **build** on it, then **prove** it.
+
+- **[engineering-standards](https://github.com/marmigrace/engineering-standards)** (standardise). Status: Active, baseline 2026.12 released. A cross-discipline engineering baseline (AI, cloud, security, delivery) with its sources cited and a deterministic checker, `python3 scripts/check.py`, that runs in CI. Start with: [the docs site](https://marmigrace.github.io/engineering-standards/).
+- **[what-if-architecture-simulator](https://github.com/marmigrace/what-if-architecture-simulator)** (build). Status: working personal demo. Security, FinOps and Reliability agents debate a design brief and a Chief Architect writes the verdict. Code sets a verdict floor, so the model can make a verdict stricter but never more lenient. It runs offline in demo mode with no API key, and its 23 tests passed in that mode on 12 December 2026. Start with: [Quick start](https://github.com/marmigrace/what-if-architecture-simulator#quick-start).
+- **[logikos](https://github.com/marmigrace/logikos)** (build). Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea: know what you have, see what a change will break, and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
+- **[visual-notes](https://github.com/marmigrace/visual-notes)** (learn). Status: Active. 145 one-page study notes on TOGAF 10, FinOps and PRINCE2 7, generated with Gemini as an experiment in learning in public. They're AI-generated, not hand-drawn. Start with: [the featured notes](https://github.com/marmigrace/visual-notes#featured-notes).
 
 ## The career, speed-run 🚆💳🏛️
 
@@ -57,9 +53,49 @@ These are personal projects built in my own time. They follow a simple loop: **l
   <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.">
 </picture>
 
+I started in 2009 as an integration developer on rail fleet maintenance. In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I'm a platform architect across cloud, integration and AI.
+
+## Certifications
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/certifications-dark.svg">
+  <img src="assets/certifications-light.svg" width="100%" alt="Certifications in four groups: architecture (three TOGAF certifications), cloud and AI (four Microsoft Fundamentals), cost and FinOps (two FinOps Foundation certifications), and service, security and delivery (ISO/IEC 27001 Foundation, ITIL 4 Foundation, CSM and CSPO). The list below has each one with its verification link.">
+</picture>
+
+<!-- certifications:start -->
+
+- The Open Group Certified: Applied TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- TOGAF Enterprise Architecture Foundation, The Open Group, Aug 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- Microsoft Certified: Azure Fundamentals (AZ-900), Microsoft, Nov 2025: listed on my professional profile
+- Microsoft Certified: Azure AI Fundamentals (AI-900), Microsoft, Dec 2025: listed on my professional profile
+- Microsoft Certified: Azure Data Fundamentals (DP-900), Microsoft, Dec 2025: listed on my professional profile
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900), Microsoft, Dec 2025: listed on my professional profile
+- FinOps Certified Practitioner, FinOps Foundation, Dec 2025: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- FinOps Certified FOCUS Analyst, FinOps Foundation, Jan 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- ISO/IEC 27001:2022 Foundation, PECB, Apr 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- ITIL 4 Foundation Certificate in IT Service Management, PeopleCert, Feb 2026: listed on my professional profile
+- Certified ScrumMaster (CSM), Scrum Alliance, Jan 2026: listed on my professional profile
+- Certified Scrum Product Owner (CSPO), Scrum Alliance, Feb 2026: [verify on Scrum Alliance](https://bcert.me/sdxfyefyk)
+
+<!-- certifications:end -->
+
+## Off the clock
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/off-the-clock-dark.svg">
+  <img src="assets/off-the-clock-light.svg" width="100%" alt="Five illustrated tiles: Lego collector; Obie and Yuki, two dachshunds who run code review; learning golf; living in Newcastle (Newy), NSW by choice; and a certification frenzy that produced 145+ AI-generated study notes.">
+</picture>
+
+Lego, two dachshunds called Obie and Yuki who run code review, golf lessons, and Newy by choice.
+
+## Get in touch
+
+Open an issue on any of the repositories above. I read them all.
+
 ## Contributing
 
-This is a profile repository and I maintain it alone. Changes start as an issue raised through intake, and a pull request then closes that issue. [AGENTS.md](AGENTS.md) has the steps. There is no single check command yet. CI runs the baseline check on every pull request.
+This is a profile repository and I maintain it alone. Changes start as an issue raised through intake, and a pull request then closes that issue. [AGENTS.md](AGENTS.md) has the steps. Run `python3 scripts/check.py` before you push: it checks links, images and alt text, and that the certifications banner matches [its data](data/certifications.json). CI adds the baseline check on every pull request.
 
 To report a security problem, see [SECURITY.md](SECURITY.md).
 

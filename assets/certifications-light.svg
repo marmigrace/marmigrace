@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="366" viewBox="0 0 1200 366" role="img" aria-labelledby="title desc">
+<title id="title">Certifications</title>
+<desc id="desc">Certifications. Architecture: The Open Group Certified: Applied TOGAF Enterprise Architecture Practitioner (The Open Group, Sep 2026); TOGAF Enterprise Architecture Practitioner (The Open Group, Sep 2026); TOGAF Enterprise Architecture Foundation (The Open Group, Aug 2026). Cloud and AI: Microsoft Certified: Azure Fundamentals (AZ-900) (Microsoft, Nov 2025); Microsoft Certified: Azure AI Fundamentals (AI-900) (Microsoft, Dec 2025); Microsoft Certified: Azure Data Fundamentals (DP-900) (Microsoft, Dec 2025); Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900) (Microsoft, Dec 2025). Cost and FinOps: FinOps Certified Practitioner (FinOps Foundation, Dec 2025); FinOps Certified FOCUS Analyst (FinOps Foundation, Jan 2026). Service, security, delivery: ISO/IEC 27001:2022 Foundation (PECB, Apr 2026); ITIL 4 Foundation Certificate in IT Service Management (PeopleCert, Feb 2026); Certified ScrumMaster (CSM) (Scrum Alliance, Jan 2026); Certified Scrum Product Owner (CSPO) (Scrum Alliance, Feb 2026).</desc>
+<rect width="1200" height="366" rx="20" fill="#F5F7F9"/>
+<clipPath id="c"><rect width="1200" height="366" rx="20"/></clipPath>
+<g clip-path="url(#c)"><rect width="1104" height="6" fill="#2B6A8F"/><rect x="1104" width="96" height="6" fill="#C4512F"/></g>
+<text x="48" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="2.4" fill="#2B6A8F">CERTIFICATIONS · EARNED, NOT PLANNED</text>
+<text x="48" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#14202B">Architecture</text>
+<rect x="48" y="108" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="68" cy="133" r="9" fill="#276E4F"/><path d="M64 133l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">Applied TOGAF Practitioner</text>
+<text x="86" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">The Open Group · Sep 2026</text>
+<rect x="48" y="166" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="68" cy="191" r="9" fill="#276E4F"/><path d="M64 191l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">TOGAF EA Practitioner</text>
+<text x="86" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">The Open Group · Sep 2026</text>
+<rect x="48" y="224" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="68" cy="249" r="9" fill="#276E4F"/><path d="M64 249l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">TOGAF EA Foundation</text>
+<text x="86" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">The Open Group · Aug 2026</text>
+<text x="334" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#14202B">Cloud and AI</text>
+<rect x="334" y="108" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="354" cy="133" r="9" fill="#276E4F"/><path d="M350 133l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">Azure Fundamentals</text>
+<text x="372" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">Microsoft · Nov 2025</text>
+<rect x="334" y="166" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="354" cy="191" r="9" fill="#276E4F"/><path d="M350 191l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">Azure AI Fundamentals</text>
+<text x="372" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">Microsoft · Dec 2025</text>
+<rect x="334" y="224" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="354" cy="249" r="9" fill="#276E4F"/><path d="M350 249l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">Azure Data Fundamentals</text>
+<text x="372" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">Microsoft · Dec 2025</text>
+<rect x="334" y="282" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="354" cy="307" r="9" fill="#276E4F"/><path d="M350 307l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">Security Fundamentals</text>
+<text x="372" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">Microsoft · Dec 2025</text>
+<text x="620" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#14202B">Cost and FinOps</text>
+<rect x="620" y="108" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="640" cy="133" r="9" fill="#276E4F"/><path d="M636 133l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="658" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">FinOps Practitioner</text>
+<text x="658" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">FinOps Foundation · Dec 2025</text>
+<rect x="620" y="166" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="640" cy="191" r="9" fill="#276E4F"/><path d="M636 191l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="658" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">FinOps FOCUS Analyst</text>
+<text x="658" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">FinOps Foundation · Jan 2026</text>
+<text x="906" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#14202B">Service, security, delivery</text>
+<rect x="906" y="108" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="926" cy="133" r="9" fill="#276E4F"/><path d="M922 133l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="944" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">ISO/IEC 27001 Foundation</text>
+<text x="944" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">PECB · Apr 2026</text>
+<rect x="906" y="166" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="926" cy="191" r="9" fill="#276E4F"/><path d="M922 191l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="944" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">ITIL 4 Foundation</text>
+<text x="944" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">PeopleCert · Feb 2026</text>
+<rect x="906" y="224" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="926" cy="249" r="9" fill="#276E4F"/><path d="M922 249l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="944" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">ScrumMaster (CSM)</text>
+<text x="944" y="265" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">Scrum Alliance · Jan 2026</text>
+<rect x="906" y="282" width="268" height="50" rx="10" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="926" cy="307" r="9" fill="#276E4F"/><path d="M922 307l3 3l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="944" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#14202B">Product Owner (CSPO)</text>
+<text x="944" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6773">Scrum Alliance · Feb 2026</text>
+<rect x="0.5" y="0.5" width="1199" height="365" rx="19.5" fill="none" stroke="#D0D7DE"/>
+</svg>
