@@ -11,42 +11,34 @@
 
 I live in Newcastle (Newy), NSW. For 20-odd years I've been the person who gets called when two systems refuse to talk to each other: trains, banks and government, mostly. I'd love to say that was a career plan. In truth, I kept volunteering to read the logs.
 
-These days I try to build platforms that are reusable, governed, testable and measurable. "Try" is doing honest work in that sentence, which is why everything below shows its evidence.
+These days I work on cloud platforms. One question keeps coming up in design reviews. If we agree on a rule today, how will the engineer on call know when something breaks it?
 
-It's all my own work, built on my own time, usually after the dogs have gone to bed. None of it is my employer's, and none of it speaks for anyone else.
+**Start with [Azure Architecture as Code](#start-here-azure-architecture-as-code).** You can see what happened when I changed one setting in Azure and broke my own rule.
 
-**New here?** Start with [Azure Architecture as Code](#start-here-azure-architecture-as-code). It's the one I'd show you first if we were standing at a whiteboard.
+These are personal projects, built in my own time, usually after the dogs have gone to bed. They don’t represent my employer or clients.
 
 ## How I work
 
-**AI drafts, code decides, a person signs.** I let an assistant write the first draft, because it types faster than I do. Then a check, a test or a deployment decides whether it's right. Then a named person (usually me, sometimes squinting) reads it and signs it off.
-
-- Decisions get written down with their sources, then turned into code and a check that can fail. A check that can't fail is just a wish.
-- Governance lives in the pipeline, not in a document nobody opens. I've written a few of those documents. I'm sorry.
-- Claims come with evidence. If I haven't tested something, the README says so.
+**AI drafts, code decides, a person signs.** I use AI to help draft a design. I write down why a decision matters and give the requirement an ID. When I can test it, I want to see the test fail for the right reason. A person still has to decide whether the design fits and whether to accept an exception.
 
 ## Start here: Azure Architecture as Code
 
-**[az-aac](https://github.com/marmigrace/az-aac)** is platform architecture with receipts. Status: Active, built in phases.
+In [az-aac](https://github.com/marmigrace/az-aac), I keep the design decision, the code that implements it and the evidence together in Git. That’s what I mean by **Architecture as Code**.
 
-An architecture diagram tells you what should exist. It goes very quiet when you ask whether the platform you deployed still matches it.
+Take Azure Event Hubs. I want clients to use Microsoft Entra ID. The [standard](https://github.com/marmigrace/az-aac/blob/main/architecture/standards/event-hubs.md) calls that requirement `EH-STD-004`. The [Terraform module](https://github.com/marmigrace/az-aac/blob/main/infra/terraform/modules/integration/event-hubs/main.tf) switches off local authentication.
 
-az-aac closes that gap for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build) and Terraform. Checks test the standard before deployment (Checkov and OPA), and Azure Policy definitions check it at runtime once an organisation assigns them. A test kit then deploys the pattern to a personal test subscription, reads it back and tears it down, ideally before it costs me anything interesting.
+Then I turned it back on in a test subscription.
 
-**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit played the villain and turned it back on by hand. Terraform noticed the drift and the as-built check failed on `EH-STD-004`. The fix put both back to green. Total damage: an estimated A$1 or less.
+Terraform spotted the change. The check against the deployed namespace told me **which design requirement I’d broken**. After the fix, Terraform reported no changes and the check passed.
 
-**Where it's up to (12 December 2026):** 74 Azure resources mapped, 15 patterns, 11 Terraform modules and 9 resources with a recorded Azure test, per its [coverage page](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md). It isn't endorsed by Microsoft and it isn't a production-certified platform. The examples haven't been verified end to end yet, and the README admits it.
-
-Start with: [Start here](https://github.com/marmigrace/az-aac/blob/main/START-HERE.md), then [Coverage](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md).
+[Read the test record](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md#drift-check-result) or [check coverage for another service](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md). The project is active. Coverage varies by service, and a test in my subscription can’t establish readiness for yours.
 
 ## Other things I've built
 
-They follow a loop I didn't plan but now pretend I did: **learn** in the open, **standardise** what works, **build** on it, then **prove** it.
-
-- **[engineering-standards](https://github.com/marmigrace/engineering-standards)** (standardise). Status: Active, baseline 2026.12 released. The engineering baseline I wish someone had handed me years ago (AI, cloud, security, delivery), with its sources cited and a checker, `python3 scripts/check.py`, that runs in CI and doesn't care about my feelings. Start with: [the docs site](https://marmigrace.github.io/engineering-standards/).
-- **[what-if-architecture-simulator](https://github.com/marmigrace/what-if-architecture-simulator)** (build). Status: working personal demo. Security, FinOps and Reliability agents argue about a design brief so you don't have to, and a Chief Architect agent writes the verdict. Code sets a verdict floor, so the model can be stricter than the rules but never more lenient. It runs offline in demo mode with no API key, and its 23 tests passed in that mode on 12 December 2026. Start with: [Quick start](https://github.com/marmigrace/what-if-architecture-simulator#quick-start).
-- **[logikos](https://github.com/marmigrace/logikos)** (build). Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea, currently living mostly in design docs and my head: know what you have, see what a change will break and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
-- **[visual-notes](https://github.com/marmigrace/visual-notes)** (learn). Status: Active. 145 one-page study notes on TOGAF 10, FinOps and PRINCE2 7, generated with Gemini as an experiment in learning in public. They're AI-generated, not hand-drawn. Trust me, my handwriting would not have helped anyone. Start with: [the featured notes](https://github.com/marmigrace/visual-notes#featured-notes).
+- **[Engineering standards](https://github.com/marmigrace/engineering-standards)**. The conventions I reuse across projects. [Try the baseline checks](https://github.com/marmigrace/engineering-standards#the-repository-baseline) and see which decisions still need a reviewer.
+- **[What-if architecture simulator](https://github.com/marmigrace/what-if-architecture-simulator#quick-start)**. Change the budget or availability target and compare two design reviews. The demo runs offline without an API key.
+- **[Logikos Nexus](https://github.com/marmigrace/logikos)**. A design I’m exploring. If a payments API loses a field, [which applications need to change](https://github.com/marmigrace/logikos/blob/main/examples/bank-scenario.md)? The example uses an invented bank. There’s no product release yet.
+- **[Visual notes](https://github.com/marmigrace/visual-notes#featured-notes)**. My TOGAF, FinOps and PRINCE2 study notes, generated with Gemini. Trust me, my handwriting wouldn’t have helped anyone.
 
 ## The career, speed-run 🚆💳🏛️
 
