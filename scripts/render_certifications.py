@@ -56,7 +56,7 @@ def render(data, theme):
          f'<rect width="{W}" height="{H}" rx="20" fill="{t["bg"]}"/>',
          f'<clipPath id="c"><rect width="{W}" height="{H}" rx="20"/></clipPath>',
          f'<g clip-path="url(#c)"><rect width="{W - 96}" height="6" fill="{t["rule"]}"/><rect x="{W - 96}" width="96" height="6" fill="{t["warm"]}"/></g>',
-         f'<text x="48" y="54" font-family="{MONO}" font-size="15" font-weight="600" letter-spacing="2.4" fill="{t["accent"]}">CERTIFICATIONS · EARNED, NOT PLANNED</text>']
+         f'<text x="48" y="54" font-family="{MONO}" font-size="15" font-weight="600" letter-spacing="2.4" fill="{t["accent"]}">CERTIFICATIONS EARNED</text>']
     for c, g in enumerate(groups):
         x = 48 + c * (colw + 18)
         o.append(f'<text x="{x}" y="92" font-family="{SANS}" font-size="18" font-weight="700" fill="{t["ink"]}">{e(g["name"])}</text>')
