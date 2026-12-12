@@ -7,8 +7,10 @@ Writes assets/certifications-{light,dark}.svg and the plain-text list between th
 certifications markers in README.md, so the picture and the text never disagree.
 
 Colours are the Ink & Signal brand tokens, the same ones as assets/hero-*.svg.
-Issuer names are plain text: no vendor logos.
+Each tile shows the issuer's own badge for that credential when data/certifications.json
+names one (assets/badges/*.png, embedded so the SVG works as an <img>), else a plain tick.
 """
+import base64
 import json
 import sys
 from html import escape
@@ -39,6 +41,10 @@ def alt_text(data):
     return "Certifications. " + ". ".join(parts) + "."
 
 
+def badge_uri(path):
+    return "data:image/png;base64," + base64.b64encode((ROOT / path).read_bytes()).decode("ascii")
+
+
 def render(data, theme):
     t = THEMES[theme]
     e = lambda s: escape(s, quote=True)
@@ -57,10 +63,13 @@ def render(data, theme):
         for r, i in enumerate(g["items"]):
             y = 108 + r * row
             o.append(f'<rect x="{x}" y="{y}" width="{colw}" height="{row - 8}" rx="10" fill="{t["panel"]}" stroke="{t["stroke"]}" stroke-width="1.5"/>')
-            o.append(f'<circle cx="{x + 20}" cy="{y + 25}" r="9" fill="{t["ok"]}"/>'
-                     f'<path d="M{x + 16} {y + 25}l3 3l5.5 -6" fill="none" stroke="{t["check"]}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>')
-            o.append(f'<text x="{x + 38}" y="{y + 22}" font-family="{SANS}" font-size="15" font-weight="600" fill="{t["ink"]}">{e(i["label"])}</text>')
-            o.append(f'<text x="{x + 38}" y="{y + 41}" font-family="{SANS}" font-size="14" fill="{t["muted"]}">{e(i["issuer"])} · {when(i["issued"])}</text>')
+            if i.get("badge"):
+                o.append(f'<image x="{x + 6}" y="{y + 3}" width="44" height="44" href="{badge_uri(i["badge"])}"/>')
+            else:
+                o.append(f'<circle cx="{x + 28}" cy="{y + 25}" r="11" fill="{t["ok"]}"/>'
+                         f'<path d="M{x + 23} {y + 25}l3.5 3.5l6.5 -7" fill="none" stroke="{t["check"]}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>')
+            o.append(f'<text x="{x + 58}" y="{y + 22}" font-family="{SANS}" font-size="15" font-weight="600" fill="{t["ink"]}">{e(i["label"])}</text>')
+            o.append(f'<text x="{x + 58}" y="{y + 41}" font-family="{SANS}" font-size="14" fill="{t["muted"]}">{e(i["issuer"])} · {when(i["issued"])}</text>')
     o.append(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="19.5" fill="none" stroke="{t["frame"]}"/>')
     o.append("</svg>")
     return "\n".join(o) + "\n"
@@ -69,11 +78,21 @@ def render(data, theme):
 START, END = "<!-- certifications:start -->", "<!-- certifications:end -->"
 
 
+def verifier(url):
+    if "credly.com" in url:
+        return "Credly"
+    if "bcert.me" in url or "scrumalliance" in url:
+        return "Scrum Alliance"
+    if "learn.microsoft.com" in url:
+        return "Microsoft Learn"
+    return "the issuer"
+
+
 def readme_list(data):
     lines = [START, ""]
     for g in data["groups"]:
         for i in g["items"]:
-            where = f'[verify on {"Credly" if "credly.com" in i["verify_url"] else "the issuer" if "opengroup" in i["verify_url"] else "Scrum Alliance"}]({i["verify_url"]})' if i["verify_url"] else "listed on my professional profile"
+            where = f'[verify on {verifier(i["verify_url"])}]({i["verify_url"]})' if i["verify_url"] else "listed on my professional profile"
             lines.append(f'- {i["full"]}, {i["issuer"]}, {when(i["issued"])}: {where}')
     lines += ["", END]
     return "\n".join(lines)
@@ -85,6 +104,10 @@ def main():
     long = [i["label"] for g in data["groups"] for i in g["items"] if len(i["label"]) > 26]
     if long:
         print("Labels longer than 26 characters overflow their box: " + ", ".join(long))
+        return 1
+    missing = [i["badge"] for g in data["groups"] for i in g["items"] if i.get("badge") and not (ROOT / i["badge"]).is_file()]
+    if missing:
+        print("Badge images not found: " + ", ".join(missing))
         return 1
     for theme in THEMES:
         path = ROOT / f"assets/certifications-{theme}.svg"

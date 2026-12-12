@@ -59,21 +59,21 @@ I started in 2009 as an integration developer on rail fleet maintenance. In 2016
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/certifications-dark.svg">
-  <img src="assets/certifications-light.svg" width="100%" alt="Certifications in four groups: architecture (three TOGAF certifications), cloud and AI (four Microsoft Fundamentals), cost and FinOps (two FinOps Foundation certifications), and service, security and delivery (ISO/IEC 27001 Foundation, ITIL 4 Foundation, CSM and CSPO). The list below has each one with its verification link.">
+  <img src="assets/certifications-light.svg" width="100%" alt="Certifications in four groups, each with its issuer's badge: architecture (three TOGAF certifications), cloud and AI (four Microsoft Fundamentals), cost and FinOps (two FinOps Foundation certifications), and service, security and delivery (ISO/IEC 27001 Foundation, ITIL 4 Foundation, CSM and CSPO). The list below has each one with its verification link.">
 </picture>
 
 <!-- certifications:start -->
 
-- The Open Group Certified: Applied TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- The Open Group Certified: Applied TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify on Credly](https://www.credly.com/badges/f48810d3-39f5-4cbc-a8b0-c4ad7ea1bec5)
 - TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
 - TOGAF Enterprise Architecture Foundation, The Open Group, Aug 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
-- Microsoft Certified: Azure Fundamentals (AZ-900), Microsoft, Nov 2025: listed on my professional profile
-- Microsoft Certified: Azure AI Fundamentals (AI-900), Microsoft, Dec 2025: listed on my professional profile
-- Microsoft Certified: Azure Data Fundamentals (DP-900), Microsoft, Dec 2025: listed on my professional profile
-- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900), Microsoft, Dec 2025: listed on my professional profile
-- FinOps Certified Practitioner, FinOps Foundation, Dec 2025: [verify on Credly](https://www.credly.com/users/marmi-richardson)
-- FinOps Certified FOCUS Analyst, FinOps Foundation, Jan 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
-- ISO/IEC 27001:2022 Foundation, PECB, Apr 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- Microsoft Certified: Azure Fundamentals (AZ-900), Microsoft, Nov 2025: [verify on Microsoft Learn](https://learn.microsoft.com/en-us/users/marmigrace/credentials/d2de0215de3f8428)
+- Microsoft Certified: Azure AI Fundamentals (AI-900), Microsoft, Dec 2025: [verify on Microsoft Learn](https://learn.microsoft.com/en-us/users/marmigrace/credentials/af0f33ea5e2f731e)
+- Microsoft Certified: Azure Data Fundamentals (DP-900), Microsoft, Dec 2025: [verify on Microsoft Learn](https://learn.microsoft.com/en-us/users/marmigrace/credentials/1f42cd12b9bd4dcc)
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900), Microsoft, Dec 2025: [verify on Microsoft Learn](https://learn.microsoft.com/en-us/users/marmigrace/credentials/b09865ce7314c46c)
+- FinOps Certified Practitioner, FinOps Foundation, Dec 2025: [verify on the issuer](https://verify.skilljar.com/c/rn8qii5tjcgd)
+- FinOps Certified FOCUS Analyst, FinOps Foundation, Jan 2026: [verify on the issuer](https://verify.skilljar.com/c/6xxkr8vf9whd)
+- ISO/IEC 27001:2022 Foundation, PECB, Apr 2026: [verify on Credly](https://www.credly.com/badges/80c0d652-1c22-4a4e-871a-d170a6281897)
 - ITIL 4 Foundation Certificate in IT Service Management, PeopleCert, Feb 2026: listed on my professional profile
 - Certified ScrumMaster (CSM), Scrum Alliance, Jan 2026: listed on my professional profile
 - Certified Scrum Product Owner (CSPO), Scrum Alliance, Feb 2026: [verify on Scrum Alliance](https://bcert.me/sdxfyefyk)
