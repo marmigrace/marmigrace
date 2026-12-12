@@ -3,15 +3,15 @@
   <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, systems architect in Newcastle NSW, who turns requirements into code. I untangle systems that weren't meant to talk and turn them into platforms you can prove. A tangle of connected systems becomes intent, code and proof, and then a person signs.">
 </picture>
 
-# Hi, I'm Marmi 👋
+# Hi, I'm Marmi
 
 *Systems architect who turns requirements into code. Also a professional untangler of systems that were never properly introduced.*
 
 **Status:** Active, and mildly over-caffeinated.
 
-I live in Newcastle (Newy), NSW. For 20-odd years I've been the person who gets called when two systems refuse to talk to each other: trains, banks and government, mostly. I'd love to say that was a career plan. Mostly I just kept volunteering to read the logs.
+I live in Newcastle (Newy), NSW. For 20-odd years I've been the person who gets called when two systems refuse to talk to each other: trains, banks and government, mostly. I'd love to say that was a career plan. In truth, I kept volunteering to read the logs.
 
-These days I try to turn messy technology requirements into platforms that are reusable, governed, testable and measurable. "Try" is doing honest work in that sentence, which is why everything below shows its evidence.
+These days I try to build platforms that are reusable, governed, testable and measurable. "Try" is doing honest work in that sentence, which is why everything below shows its evidence.
 
 It's all my own work, built on my own time, usually after the dogs have gone to bed. None of it is my employer's, and none of it speaks for anyone else.
 
@@ -31,9 +31,9 @@ It's all my own work, built on my own time, usually after the dogs have gone to 
 
 An architecture diagram tells you what should exist. It goes very quiet when you ask whether the platform you deployed still matches it.
 
-az-aac joins those steps up for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build) and Terraform. Checks test the standard before deployment (Checkov and OPA), and Azure Policy definitions check it at runtime once an organisation assigns them. A test kit then deploys the pattern to a personal test subscription, reads it back and tears it down, ideally before it costs me anything interesting.
+az-aac closes that gap for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build) and Terraform. Checks test the standard before deployment (Checkov and OPA), and Azure Policy definitions check it at runtime once an organisation assigns them. A test kit then deploys the pattern to a personal test subscription, reads it back and tears it down, ideally before it costs me anything interesting.
 
-**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit played the villain and turned it back on by hand. Terraform noticed the drift, the as-built check failed on `EH-STD-004`, and the fix put both back to green. Total damage: an estimated A$1 or less.
+**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit played the villain and turned it back on by hand. Terraform noticed the drift and the as-built check failed on `EH-STD-004`. The fix put both back to green. Total damage: an estimated A$1 or less.
 
 **Where it's up to (12 December 2026):** 74 Azure resources mapped, 15 patterns, 11 Terraform modules and 9 resources with a recorded Azure test, per its [coverage page](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md). It isn't endorsed by Microsoft and it isn't a production-certified platform. The examples haven't been verified end to end yet, and the README admits it.
 
@@ -45,7 +45,7 @@ They follow a loop I didn't plan but now pretend I did: **learn** in the open, *
 
 - **[engineering-standards](https://github.com/marmigrace/engineering-standards)** (standardise). Status: Active, baseline 2026.12 released. The engineering baseline I wish someone had handed me years ago (AI, cloud, security, delivery), with its sources cited and a checker, `python3 scripts/check.py`, that runs in CI and doesn't care about my feelings. Start with: [the docs site](https://marmigrace.github.io/engineering-standards/).
 - **[what-if-architecture-simulator](https://github.com/marmigrace/what-if-architecture-simulator)** (build). Status: working personal demo. Security, FinOps and Reliability agents argue about a design brief so you don't have to, and a Chief Architect agent writes the verdict. Code sets a verdict floor, so the model can be stricter than the rules but never more lenient. It runs offline in demo mode with no API key, and its 23 tests passed in that mode on 12 December 2026. Start with: [Quick start](https://github.com/marmigrace/what-if-architecture-simulator#quick-start).
-- **[logikos](https://github.com/marmigrace/logikos)** (build). Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea, currently living mostly in design docs and my head: know what you have, see what a change will break, and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
+- **[logikos](https://github.com/marmigrace/logikos)** (build). Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea, currently living mostly in design docs and my head: know what you have, see what a change will break and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
 - **[visual-notes](https://github.com/marmigrace/visual-notes)** (learn). Status: Active. 145 one-page study notes on TOGAF 10, FinOps and PRINCE2 7, generated with Gemini as an experiment in learning in public. They're AI-generated, not hand-drawn. Trust me, my handwriting would not have helped anyone. Start with: [the featured notes](https://github.com/marmigrace/visual-notes#featured-notes).
 
 ## The career, speed-run 🚆💳🏛️
