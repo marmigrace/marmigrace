@@ -1,6 +1,6 @@
 # Obie and Yuki, illustrated
 
-Two options for Marmi to pick from. Neither is used in the profile yet.
+Marmi chose both (12 December 2026). The watercolour sits under Off the clock and the sticker under Get in touch.
 
 | File | Style | Size |
 |---|---|---|

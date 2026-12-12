@@ -91,9 +91,19 @@ I started in 2009 as an integration developer on rail fleet maintenance. In 2016
 
 Lego, golf lessons (results pending), Newy by choice, and two dachshunds called Obie and Yuki who run code review. Their approval process is mostly snacks.
 
+<p align="center">
+  <img src="assets/dogs/dogs-watercolour.jpg" width="640" alt="Watercolour illustration of Obie and Yuki, two long-haired dachshunds, one cream with red speckles and one black and tan, sitting beside a code review printout with a pawprint stamp. AI-generated with Gemini.">
+  <br><sub>Obie and Yuki, senior reviewers. Illustration AI-generated with Gemini.</sub>
+</p>
+
 ## Get in touch
 
 Open an issue on any of the repositories above. I read them all, usually with a coffee in hand.
+
+<p align="center">
+  <img src="assets/dogs/dogs-sticker.jpg" width="120" alt="Cartoon sticker of Obie and Yuki peeking over a laptop that shows a green tick. AI-generated with Gemini.">
+  <br><sub>Approved by Obie and Yuki. Illustration AI-generated with Gemini.</sub>
+</p>
 
 ## Contributing
 
