@@ -1,5 +1,5 @@
 {
-  "note": "Certifications Marmi holds, from her professional profile (12 December 2026). Add one entry and run python3 scripts/render_certifications.py. verify_url is a public page that shows the credential (her Credly wallet, or the issuer's own page); leave it null until one is confirmed, and the README then says the credential is listed on her professional profile.",
+  "note": "Certifications Marmi holds (12 December 2026). Sources: her LinkedIn Licences and certifications section and Credly wallet; Microsoft certifications from her Microsoft Learn transcript. Add one entry and run python3 scripts/render_certifications.py. verify_url is a public page that shows the credential (Credly, or the issuer's own page). Leave it null until one is confirmed, or when the page shows something the profile must not (the CSM page names an employer); the README then says the credential is listed on her professional profile. badge is the issuer's badge image for that credential, shown on the banner; null shows a plain tick.",
   "groups": [
     {
       "name": "Architecture",
@@ -10,7 +10,8 @@
           "issuer": "The Open Group",
           "issued": "2026-09",
           "id": null,
-          "verify_url": "https://www.credly.com/users/marmi-richardson"
+          "verify_url": "https://www.credly.com/badges/f48810d3-39f5-4cbc-a8b0-c4ad7ea1bec5",
+          "badge": "assets/badges/togaf-applied-practitioner.png"
         },
         {
           "label": "TOGAF EA Practitioner",
@@ -18,7 +19,8 @@
           "issuer": "The Open Group",
           "issued": "2026-09",
           "id": "204746",
-          "verify_url": "https://www.credly.com/users/marmi-richardson"
+          "verify_url": "https://www.credly.com/users/marmi-richardson",
+          "badge": "assets/badges/togaf-practitioner.png"
         },
         {
           "label": "TOGAF EA Foundation",
@@ -26,7 +28,8 @@
           "issuer": "The Open Group",
           "issued": "2026-08",
           "id": "204746",
-          "verify_url": "https://www.credly.com/users/marmi-richardson"
+          "verify_url": "https://www.credly.com/users/marmi-richardson",
+          "badge": "assets/badges/togaf-foundation.png"
         }
       ]
     },
@@ -39,7 +42,8 @@
           "issuer": "Microsoft",
           "issued": "2025-11",
           "id": "D2DE0215DE3F8428",
-          "verify_url": null
+          "verify_url": "https://learn.microsoft.com/en-us/users/marmigrace/credentials/d2de0215de3f8428",
+          "badge": "assets/badges/microsoft-fundamentals.png"
         },
         {
           "label": "Azure AI Fundamentals",
@@ -47,7 +51,8 @@
           "issuer": "Microsoft",
           "issued": "2025-12",
           "id": "AF0F33EA5E2F731E",
-          "verify_url": null
+          "verify_url": "https://learn.microsoft.com/en-us/users/marmigrace/credentials/af0f33ea5e2f731e",
+          "badge": "assets/badges/microsoft-fundamentals.png"
         },
         {
           "label": "Azure Data Fundamentals",
@@ -55,7 +60,8 @@
           "issuer": "Microsoft",
           "issued": "2025-12",
           "id": "1F42CD12B9BD4DCC",
-          "verify_url": null
+          "verify_url": "https://learn.microsoft.com/en-us/users/marmigrace/credentials/1f42cd12b9bd4dcc",
+          "badge": "assets/badges/microsoft-fundamentals.png"
         },
         {
           "label": "Security Fundamentals",
@@ -63,7 +69,8 @@
           "issuer": "Microsoft",
           "issued": "2025-12",
           "id": "B09865CE7314C46C",
-          "verify_url": null
+          "verify_url": "https://learn.microsoft.com/en-us/users/marmigrace/credentials/b09865ce7314c46c",
+          "badge": "assets/badges/microsoft-fundamentals.png"
         }
       ]
     },
@@ -76,7 +83,8 @@
           "issuer": "FinOps Foundation",
           "issued": "2025-12",
           "id": "rn8qii5tjcgd",
-          "verify_url": "https://www.credly.com/users/marmi-richardson"
+          "verify_url": "https://verify.skilljar.com/c/rn8qii5tjcgd",
+          "badge": "assets/badges/finops-practitioner.png"
         },
         {
           "label": "FinOps FOCUS Analyst",
@@ -84,7 +92,8 @@
           "issuer": "FinOps Foundation",
           "issued": "2026-01",
           "id": "6xxkr8vf9whd",
-          "verify_url": "https://www.credly.com/users/marmi-richardson"
+          "verify_url": "https://verify.skilljar.com/c/6xxkr8vf9whd",
+          "badge": "assets/badges/finops-focus-analyst.png"
         }
       ]
     },
@@ -97,7 +106,8 @@
           "issuer": "PECB",
           "issued": "2026-04",
           "id": null,
-          "verify_url": "https://www.credly.com/users/marmi-richardson"
+          "verify_url": "https://www.credly.com/badges/80c0d652-1c22-4a4e-871a-d170a6281897",
+          "badge": "assets/badges/iso27001-foundation.png"
         },
         {
           "label": "ITIL 4 Foundation",
@@ -105,7 +115,8 @@
           "issuer": "PeopleCert",
           "issued": "2026-02",
           "id": "GR671861796MR",
-          "verify_url": null
+          "verify_url": null,
+          "badge": "assets/badges/itil4-foundation.png"
         },
         {
           "label": "ScrumMaster (CSM)",
@@ -113,7 +124,8 @@
           "issuer": "Scrum Alliance",
           "issued": "2026-01",
           "id": "2161995",
-          "verify_url": null
+          "verify_url": null,
+          "badge": "assets/badges/csm.png"
         },
         {
           "label": "Product Owner (CSPO)",
@@ -121,7 +133,8 @@
           "issuer": "Scrum Alliance",
           "issued": "2026-02",
           "id": null,
-          "verify_url": "https://bcert.me/sdxfyefyk"
+          "verify_url": "https://bcert.me/sdxfyefyk",
+          "badge": "assets/badges/cspo.png"
         }
       ]
     }
