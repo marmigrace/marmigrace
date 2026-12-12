@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # (name, command, file that must exist first, or None). Filled in per repository.
 PROJECT = [
-    # none yet
+    ("Certifications banner is current", [sys.executable, "scripts/render_certifications.py", "--check"], "data/certifications.json"),
 ]
 
 MD_LINK = re.compile(r"\]\(\s*<?([^)\s>]+)>?(?:\s+\"[^\"]*\")?\s*\)")
@@ -58,6 +58,36 @@ def broken_links():
     return problems
 
 
+HTML_SRC = re.compile(r"""<(?:img|source)\b[^>]*?\b(src|srcset)\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
+IMG_TAG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
+ALT = re.compile(r"""\balt\s*=\s*["']\s*[^"'\s][^"']*["']""", re.IGNORECASE)
+
+
+def broken_images():
+    """HTML images: every local src or srcset file exists, and every <img> has non-empty alt text.
+
+    The Markdown link check above does not read <picture>, <source> or <img>, which is
+    how this profile shows its light and dark banners.
+    """
+    problems = []
+    for md in tracked_markdown():
+        if not md.is_file():
+            continue
+        text = md.read_text(encoding="utf-8", errors="replace")
+        for number, line in enumerate(text.splitlines(), 1):
+            for _, value in HTML_SRC.findall(line):
+                for candidate in value.split(","):
+                    target = candidate.strip().split(" ", 1)[0]
+                    if not target or EXTERNAL.match(target):
+                        continue
+                    if not (md.parent / unquote(target)).exists():
+                        problems.append(f"{md.relative_to(ROOT)}:{number}: missing image {target}")
+        for tag in IMG_TAG.findall(text):
+            if not ALT.search(tag):
+                problems.append(f"{md.relative_to(ROOT)}: <img> without alt text: {tag[:80]}")
+    return problems
+
+
 def main():
     failed, skipped, ran = [], [], 0
     print("== Local Markdown links", flush=True)
@@ -67,6 +97,13 @@ def main():
         print(problem)
     if problems:
         failed.append("Local Markdown links")
+    print("== HTML images and alt text", flush=True)
+    ran += 1
+    problems = broken_images()
+    for problem in problems:
+        print(problem)
+    if problems:
+        failed.append("HTML images and alt text")
     for name, command, needs in PROJECT:
         print(f"== {name}: {' '.join(command)}", flush=True)
         if needs and not (ROOT / needs).exists():
