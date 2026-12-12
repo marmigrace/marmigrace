@@ -74,7 +74,7 @@ I started in 2009 as an integration developer on rail fleet maintenance. In 2016
 - FinOps Certified Practitioner, FinOps Foundation, Dec 2025: [verify on the issuer](https://verify.skilljar.com/c/rn8qii5tjcgd)
 - FinOps Certified FOCUS Analyst, FinOps Foundation, Jan 2026: [verify on the issuer](https://verify.skilljar.com/c/6xxkr8vf9whd)
 - ISO/IEC 27001:2022 Foundation, PECB, Apr 2026: [verify on Credly](https://www.credly.com/badges/80c0d652-1c22-4a4e-871a-d170a6281897)
-- ITIL 4 Foundation Certificate in IT Service Management, PeopleCert, Feb 2026: listed on my professional profile
+- ITIL 4 Foundation Certificate in IT Service Management, PeopleCert, Feb 2026: [verify on PeopleCert](https://badges.peoplecert.org/Badge/en/2/26077BF9-E715-4343-9D5E-462180AAAE4E)
 - Certified ScrumMaster (CSM), Scrum Alliance, Jan 2026: listed on my professional profile
 - Certified Scrum Product Owner (CSPO), Scrum Alliance, Feb 2026: [verify on Scrum Alliance](https://bcert.me/sdxfyefyk)
 

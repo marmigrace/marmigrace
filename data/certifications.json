@@ -115,7 +115,7 @@
           "issuer": "PeopleCert",
           "issued": "2026-02",
           "id": "GR671861796MR",
-          "verify_url": null,
+          "verify_url": "https://badges.peoplecert.org/Badge/en/2/26077BF9-E715-4343-9D5E-462180AAAE4E",
           "badge": "assets/badges/itil4-foundation.png"
         },
         {
