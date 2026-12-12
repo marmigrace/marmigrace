@@ -25,13 +25,13 @@ In practice that means:
 
 ## Start here: Azure Architecture as Code
 
-**[az-aac](https://github.com/marmigrace/az-aac)** · Platform architecture and continuous assurance · Status: Active, built in phases
+**[az-aac](https://github.com/marmigrace/az-aac)** shows platform architecture and continuous assurance. Status: Active, built in phases.
 
 An architecture diagram tells you what should exist. It can't tell you whether the platform you deployed still meets the design.
 
-az-aac joins those steps up for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build), Terraform, and checks that test the standard before deployment (Checkov and OPA) and after it (Azure Policy). A test kit then deploys the pattern to a real subscription, reads it back and tears it down.
+az-aac joins those steps up for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build), Terraform, checks that test the standard before deployment (Checkov and OPA), and Azure Policy definitions that check it at runtime once an organisation assigns them. A test kit then deploys the pattern to a personal test subscription, reads it back and tears it down.
 
-**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit turned it on by hand. Terraform saw the drift, the as-built check failed on `EH-STD-004`, and the fix brought both back to green. The run cost under A$1.
+**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit simulated someone turning it on by hand. Terraform saw the drift and the as-built check failed on `EH-STD-004`. The fix brought both back to green. The run cost an estimated A$1 or less.
 
 **Where it's up to (12 December 2026):** 74 Azure resources mapped, 15 patterns, 11 Terraform modules and 9 resources with a recorded Azure test, per its [coverage page](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md). It is not endorsed by Microsoft and isn't a production-certified platform. The examples haven't been verified end to end, and the README says so.
 
@@ -41,10 +41,10 @@ Start with: [Start here](https://github.com/marmigrace/az-aac/blob/main/START-HE
 
 They follow a loop: **learn** in the open, **standardise** what works, **build** on it, then **prove** it.
 
-- **[engineering-standards](https://github.com/marmigrace/engineering-standards)** · Standardise · Status: Active, baseline 2026.12 released. A cross-discipline engineering baseline (AI, cloud, security, delivery) with every source cited and a deterministic checker, `python3 scripts/check.py`, that runs in CI. Start with: [the docs site](https://marmigrace.github.io/engineering-standards/).
-- **[what-if-architecture-simulator](https://github.com/marmigrace/what-if-architecture-simulator)** · Build · Status: working personal demo. Security, FinOps and Reliability agents debate a design brief and a Chief Architect writes the verdict. Code sets a verdict floor, so the model can make a verdict stricter but never more lenient. It runs offline in demo mode with no API key, and its 23 tests passed in that mode on 12 December 2026. Start with: [Quick start](https://github.com/marmigrace/what-if-architecture-simulator#quick-start).
-- **[logikos](https://github.com/marmigrace/logikos)** · Build · Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea: know what you have, see what a change will break, and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
-- **[visual-notes](https://github.com/marmigrace/visual-notes)** · Learn · Status: Active. 145 one-page study notes on TOGAF 10, FinOps and PRINCE2 7, generated with Gemini as an experiment in learning in public. They're AI-generated, not hand-drawn. Start with: [the featured notes](https://github.com/marmigrace/visual-notes#featured-notes).
+- **[engineering-standards](https://github.com/marmigrace/engineering-standards)** (standardise). Status: Active, baseline 2026.12 released. A cross-discipline engineering baseline (AI, cloud, security, delivery) with its sources cited and a deterministic checker, `python3 scripts/check.py`, that runs in CI. Start with: [the docs site](https://marmigrace.github.io/engineering-standards/).
+- **[what-if-architecture-simulator](https://github.com/marmigrace/what-if-architecture-simulator)** (build). Status: working personal demo. Security, FinOps and Reliability agents debate a design brief and a Chief Architect writes the verdict. Code sets a verdict floor, so the model can make a verdict stricter but never more lenient. It runs offline in demo mode with no API key, and its 23 tests passed in that mode on 12 December 2026. Start with: [Quick start](https://github.com/marmigrace/what-if-architecture-simulator#quick-start).
+- **[logikos](https://github.com/marmigrace/logikos)** (build). Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea: know what you have, see what a change will break, and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
+- **[visual-notes](https://github.com/marmigrace/visual-notes)** (learn). Status: Active. 145 one-page study notes on TOGAF 10, FinOps and PRINCE2 7, generated with Gemini as an experiment in learning in public. They're AI-generated, not hand-drawn. Start with: [the featured notes](https://github.com/marmigrace/visual-notes#featured-notes).
 
 ## The career, speed-run 🚆💳🏛️
 
@@ -52,6 +52,8 @@ They follow a loop: **learn** in the open, **standardise** what works, **build**
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
   <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.">
 </picture>
+
+I started in 2009 as an integration developer on rail fleet maintenance. In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I'm a platform architect across cloud, integration and AI.
 
 ## Certifications
 
@@ -62,19 +64,19 @@ They follow a loop: **learn** in the open, **standardise** what works, **build**
 
 <!-- certifications:start -->
 
-- The Open Group Certified: Applied TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify](https://www.credly.com/users/marmi-richardson)
-- TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify](https://www.credly.com/users/marmi-richardson)
-- TOGAF Enterprise Architecture Foundation, The Open Group, Aug 2026: [verify](https://www.credly.com/users/marmi-richardson)
+- The Open Group Certified: Applied TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- TOGAF Enterprise Architecture Practitioner, The Open Group, Sep 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- TOGAF Enterprise Architecture Foundation, The Open Group, Aug 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
 - Microsoft Certified: Azure Fundamentals (AZ-900), Microsoft, Nov 2025: listed on my professional profile
 - Microsoft Certified: Azure AI Fundamentals (AI-900), Microsoft, Dec 2025: listed on my professional profile
 - Microsoft Certified: Azure Data Fundamentals (DP-900), Microsoft, Dec 2025: listed on my professional profile
 - Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900), Microsoft, Dec 2025: listed on my professional profile
-- FinOps Certified Practitioner, FinOps Foundation, Dec 2025: [verify](https://www.credly.com/users/marmi-richardson)
-- FinOps Certified FOCUS Analyst, FinOps Foundation, Jan 2026: [verify](https://www.credly.com/users/marmi-richardson)
-- ISO/IEC 27001:2022 Foundation, PECB, Apr 2026: [verify](https://www.credly.com/users/marmi-richardson)
+- FinOps Certified Practitioner, FinOps Foundation, Dec 2025: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- FinOps Certified FOCUS Analyst, FinOps Foundation, Jan 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
+- ISO/IEC 27001:2022 Foundation, PECB, Apr 2026: [verify on Credly](https://www.credly.com/users/marmi-richardson)
 - ITIL 4 Foundation Certificate in IT Service Management, PeopleCert, Feb 2026: listed on my professional profile
 - Certified ScrumMaster (CSM), Scrum Alliance, Jan 2026: listed on my professional profile
-- Certified Scrum Product Owner (CSPO), Scrum Alliance, Feb 2026: [verify](https://bcert.me/sdxfyefyk)
+- Certified Scrum Product Owner (CSPO), Scrum Alliance, Feb 2026: [verify on Scrum Alliance](https://bcert.me/sdxfyefyk)
 
 <!-- certifications:end -->
 
@@ -84,6 +86,8 @@ They follow a loop: **learn** in the open, **standardise** what works, **build**
   <source media="(prefers-color-scheme: dark)" srcset="assets/off-the-clock-dark.svg">
   <img src="assets/off-the-clock-light.svg" width="100%" alt="Five illustrated tiles: Lego collector; Obie and Yuki, two dachshunds who run code review; learning golf; living in Newcastle (Newy), NSW by choice; and a certification frenzy that produced 145+ AI-generated study notes.">
 </picture>
+
+Lego, two dachshunds called Obie and Yuki who run code review, golf lessons, and Newy by choice.
 
 ## Get in touch
 

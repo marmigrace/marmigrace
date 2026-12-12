@@ -73,7 +73,7 @@ def readme_list(data):
     lines = [START, ""]
     for g in data["groups"]:
         for i in g["items"]:
-            where = f'[verify]({i["verify_url"]})' if i["verify_url"] else "listed on my professional profile"
+            where = f'[verify on {"Credly" if "credly.com" in i["verify_url"] else "the issuer" if "opengroup" in i["verify_url"] else "Scrum Alliance"}]({i["verify_url"]})' if i["verify_url"] else "listed on my professional profile"
             lines.append(f'- {i["full"]}, {i["issuer"]}, {when(i["issued"])}: {where}')
     lines += ["", END]
     return "\n".join(lines)
