@@ -19,7 +19,7 @@ It's all my own work, built on my own time, usually after the dogs have gone to 
 
 ## How I work
 
-**AI drafts, code decides, a person signs.** I let an assistant write the first draft, because it types faster than I do. Then a check, a test or a deployment decides whether it's actually right. Then a named person (usually me, sometimes squinting) reads it and signs it off.
+**AI drafts, code decides, a person signs.** I let an assistant write the first draft, because it types faster than I do. Then a check, a test or a deployment decides whether it's right. Then a named person (usually me, sometimes squinting) reads it and signs it off.
 
 - Decisions get written down with their sources, then turned into code and a check that can fail. A check that can't fail is just a wish.
 - Governance lives in the pipeline, not in a document nobody opens. I've written a few of those documents. I'm sorry.
