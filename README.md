@@ -5,46 +5,48 @@
 
 # Hi, I'm Marmi 👋
 
-**Status:** Active.
+*Platform architect by day. Professional untangler of systems that were never properly introduced.*
 
-I'm a platform architect in Newcastle (Newy), NSW. I've spent 20+ years connecting systems that were never meant to talk to each other, across trains, banks and government. These days I'm a **professional untangler**: I turn messy technology requirements into platforms that are reusable, governed, testable and measurable.
+**Status:** Active, and mildly over-caffeinated.
 
-Everything below is my own work, built in my own time. None of it is my employer's, and none of it speaks for anyone else.
+I live in Newcastle (Newy), NSW. For 20-odd years I've been the person who gets called when two systems refuse to talk to each other: trains, banks and government, mostly. I'd love to say that was a career plan. Mostly I just kept volunteering to read the logs.
 
-**New here?** Start with [Azure Architecture as Code](#start-here-azure-architecture-as-code). It's the project that shows how I work best.
+These days I try to turn messy technology requirements into platforms that are reusable, governed, testable and measurable. "Try" is doing honest work in that sentence, which is why everything below shows its evidence.
+
+It's all my own work, built on my own time, usually after the dogs have gone to bed. None of it is my employer's, and none of it speaks for anyone else.
+
+**New here?** Start with [Azure Architecture as Code](#start-here-azure-architecture-as-code). It's the one I'd show you first if we were standing at a whiteboard.
 
 ## How I work
 
-**AI drafts, code decides, a person signs.** An assistant can write the first draft. A check, a test or a deployment decides whether it's right. Then a named person reads it and signs it off.
+**AI drafts, code decides, a person signs.** I let an assistant write the first draft, because it types faster than I do. Then a check, a test or a deployment decides whether it's actually right. Then a named person (usually me, sometimes squinting) reads it and signs it off.
 
-In practice that means:
-
-- A design decision is written down with its sources, then turned into code and a check that can fail.
-- Governance runs inside the pipeline, not in a document nobody opens.
-- A claim comes with its evidence. Anything I haven't tested says so.
+- Decisions get written down with their sources, then turned into code and a check that can fail. A check that can't fail is just a wish.
+- Governance lives in the pipeline, not in a document nobody opens. I've written a few of those documents. I'm sorry.
+- Claims come with evidence. If I haven't tested something, the README says so.
 
 ## Start here: Azure Architecture as Code
 
-**[az-aac](https://github.com/marmigrace/az-aac)** shows platform architecture and continuous assurance. Status: Active, built in phases.
+**[az-aac](https://github.com/marmigrace/az-aac)** is platform architecture with receipts. Status: Active, built in phases.
 
-An architecture diagram tells you what should exist. It can't tell you whether the platform you deployed still meets the design.
+An architecture diagram tells you what should exist. It goes very quiet when you ask whether the platform you deployed still matches it.
 
-az-aac joins those steps up for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build), Terraform, checks that test the standard before deployment (Checkov and OPA), and Azure Policy definitions that check it at runtime once an organisation assigns them. A test kit then deploys the pattern to a personal test subscription, reads it back and tears it down.
+az-aac joins those steps up for Azure. Each resource gets a cited standard (what must be true), a pattern (one configuration to build) and Terraform. Checks test the standard before deployment (Checkov and OPA), and Azure Policy definitions check it at runtime once an organisation assigns them. A test kit then deploys the pattern to a personal test subscription, reads it back and tears it down, ideally before it costs me anything interesting.
 
-**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit simulated someone turning it on by hand. Terraform saw the drift and the as-built check failed on `EH-STD-004`. The fix brought both back to green. The run cost an estimated A$1 or less.
+**One example, end to end.** The Event Hubs standard says local (shared-key) authentication must be off (`EH-STD-004`). In the [recorded Azure test](https://github.com/marmigrace/az-aac/blob/main/infra/tests/azure/event-hubs/evidence-2026-12-11.md), the kit played the villain and turned it back on by hand. Terraform noticed the drift, the as-built check failed on `EH-STD-004`, and the fix put both back to green. Total damage: an estimated A$1 or less.
 
-**Where it's up to (12 December 2026):** 74 Azure resources mapped, 15 patterns, 11 Terraform modules and 9 resources with a recorded Azure test, per its [coverage page](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md). It is not endorsed by Microsoft and isn't a production-certified platform. The examples haven't been verified end to end, and the README says so.
+**Where it's up to (12 December 2026):** 74 Azure resources mapped, 15 patterns, 11 Terraform modules and 9 resources with a recorded Azure test, per its [coverage page](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md). It isn't endorsed by Microsoft and it isn't a production-certified platform. The examples haven't been verified end to end yet, and the README admits it.
 
 Start with: [Start here](https://github.com/marmigrace/az-aac/blob/main/START-HERE.md), then [Coverage](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md).
 
 ## Other things I've built
 
-They follow a loop: **learn** in the open, **standardise** what works, **build** on it, then **prove** it.
+They follow a loop I didn't plan but now pretend I did: **learn** in the open, **standardise** what works, **build** on it, then **prove** it.
 
-- **[engineering-standards](https://github.com/marmigrace/engineering-standards)** (standardise). Status: Active, baseline 2026.12 released. A cross-discipline engineering baseline (AI, cloud, security, delivery) with its sources cited and a deterministic checker, `python3 scripts/check.py`, that runs in CI. Start with: [the docs site](https://marmigrace.github.io/engineering-standards/).
-- **[what-if-architecture-simulator](https://github.com/marmigrace/what-if-architecture-simulator)** (build). Status: working personal demo. Security, FinOps and Reliability agents debate a design brief and a Chief Architect writes the verdict. Code sets a verdict floor, so the model can make a verdict stricter but never more lenient. It runs offline in demo mode with no API key, and its 23 tests passed in that mode on 12 December 2026. Start with: [Quick start](https://github.com/marmigrace/what-if-architecture-simulator#quick-start).
-- **[logikos](https://github.com/marmigrace/logikos)** (build). Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea: know what you have, see what a change will break, and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
-- **[visual-notes](https://github.com/marmigrace/visual-notes)** (learn). Status: Active. 145 one-page study notes on TOGAF 10, FinOps and PRINCE2 7, generated with Gemini as an experiment in learning in public. They're AI-generated, not hand-drawn. Start with: [the featured notes](https://github.com/marmigrace/visual-notes#featured-notes).
+- **[engineering-standards](https://github.com/marmigrace/engineering-standards)** (standardise). Status: Active, baseline 2026.12 released. The engineering baseline I wish someone had handed me years ago (AI, cloud, security, delivery), with its sources cited and a checker, `python3 scripts/check.py`, that runs in CI and doesn't care about my feelings. Start with: [the docs site](https://marmigrace.github.io/engineering-standards/).
+- **[what-if-architecture-simulator](https://github.com/marmigrace/what-if-architecture-simulator)** (build). Status: working personal demo. Security, FinOps and Reliability agents argue about a design brief so you don't have to, and a Chief Architect agent writes the verdict. Code sets a verdict floor, so the model can be stricter than the rules but never more lenient. It runs offline in demo mode with no API key, and its 23 tests passed in that mode on 12 December 2026. Start with: [Quick start](https://github.com/marmigrace/what-if-architecture-simulator#quick-start).
+- **[logikos](https://github.com/marmigrace/logikos)** (build). Status: design stage, nothing released or for sale. Logikos Nexus is my long-term product idea, currently living mostly in design docs and my head: know what you have, see what a change will break, and prove it. Start with: [Where I'd start](https://github.com/marmigrace/logikos#where-id-start-nexus-discover).
+- **[visual-notes](https://github.com/marmigrace/visual-notes)** (learn). Status: Active. 145 one-page study notes on TOGAF 10, FinOps and PRINCE2 7, generated with Gemini as an experiment in learning in public. They're AI-generated, not hand-drawn. Trust me, my handwriting would not have helped anyone. Start with: [the featured notes](https://github.com/marmigrace/visual-notes#featured-notes).
 
 ## The career, speed-run 🚆💳🏛️
 
@@ -53,7 +55,7 @@ They follow a loop: **learn** in the open, **standardise** what works, **build**
   <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now platform architect across cloud, integration and AI.">
 </picture>
 
-I started in 2009 as an integration developer on rail fleet maintenance. In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I'm a platform architect across cloud, integration and AI.
+I started in 2009 as an integration developer on rail fleet maintenance. In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I'm a platform architect across cloud, integration and AI. Along the way I learnt that every integration is easy until the second system joins.
 
 ## Certifications
 
@@ -87,11 +89,11 @@ I started in 2009 as an integration developer on rail fleet maintenance. In 2016
   <img src="assets/off-the-clock-light.svg" width="100%" alt="Five illustrated tiles: Lego collector; Obie and Yuki, two dachshunds who run code review; learning golf; living in Newcastle (Newy), NSW by choice; and a certification frenzy that produced 145+ AI-generated study notes.">
 </picture>
 
-Lego, two dachshunds called Obie and Yuki who run code review, golf lessons, and Newy by choice.
+Lego, golf lessons (results pending), Newy by choice, and two dachshunds called Obie and Yuki who run code review. Their approval process is mostly snacks.
 
 ## Get in touch
 
-Open an issue on any of the repositories above. I read them all.
+Open an issue on any of the repositories above. I read them all, usually with a coffee in hand.
 
 ## Contributing
 
