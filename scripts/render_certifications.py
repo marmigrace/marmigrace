@@ -83,6 +83,8 @@ def verifier(url):
         return "Credly"
     if "bcert.me" in url or "scrumalliance" in url:
         return "Scrum Alliance"
+    if "peoplecert.org" in url:
+        return "PeopleCert"
     if "learn.microsoft.com" in url:
         return "Microsoft Learn"
     return "the issuer"
