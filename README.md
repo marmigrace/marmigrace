@@ -9,6 +9,14 @@
 
 **Status:** Active, and mildly over-caffeinated.
 
+<p>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white" alt="Azure">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white" alt="Claude">
+</p>
+
 I live in Newcastle (Newy), NSW. For 20-odd years I've been the person who gets called when two systems refuse to talk to each other: trains, banks and government, mostly. I'd love to say that was a career plan. In truth, I kept volunteering to read the logs.
 
 These days I work on cloud platforms. One question keeps coming up in design reviews. If we agree on a rule today, how will the engineer on call know when something breaks it?
