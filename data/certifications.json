@@ -1,5 +1,5 @@
 {
-  "note": "Certifications Marmi holds (12 December 2026). Sources: her LinkedIn Licences and certifications section and Credly wallet; Microsoft certifications from her Microsoft Learn transcript. Add one entry and run python3 scripts/render_certifications.py. verify_url is a public page that shows the credential (Credly, or the issuer's own page). Leave it null until one is confirmed, or when the page shows something the profile must not (the CSM page names an employer); the README then says the credential is listed on her professional profile. badge is the issuer's badge image for that credential, shown on the banner; null shows a plain tick.",
+  "note": "Certifications Marmi holds. Add one entry and run python3 scripts/render_certifications.py. verify_url is a public page that shows the credential; null means the badge has no link. badge is the issuer's badge image and is required.",
   "groups": [
     {
       "name": "Architecture",
@@ -19,7 +19,7 @@
           "issuer": "The Open Group",
           "issued": "2026-09",
           "id": "204746",
-          "verify_url": "https://www.credly.com/users/marmi-richardson",
+          "verify_url": "https://www.credly.com/badges/f086c6a4-2897-464e-8cba-b84d74e2d72a",
           "badge": "assets/badges/togaf-practitioner.png"
         },
         {
@@ -28,7 +28,7 @@
           "issuer": "The Open Group",
           "issued": "2026-08",
           "id": "204746",
-          "verify_url": "https://www.credly.com/users/marmi-richardson",
+          "verify_url": "https://www.credly.com/badges/9fc54c6c-3fcc-4866-9f17-492f326cb0bd",
           "badge": "assets/badges/togaf-foundation.png"
         }
       ]
@@ -124,7 +124,7 @@
           "issuer": "Scrum Alliance",
           "issued": "2026-01",
           "id": "2161995",
-          "verify_url": null,
+          "verify_url": "https://certification.scrumalliance.org/accounts/1808169-marmi-richardson/certifications/2161995-csm",
           "badge": "assets/badges/csm.png"
         },
         {
