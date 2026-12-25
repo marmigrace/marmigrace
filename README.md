@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white" alt="Claude">
 </p>
 
-I live in Newcastle (Newy), NSW. For 20-odd years I've been the person who gets called when two systems refuse to talk to each other: trains, banks and government, mostly. I'd love to say that was a career plan. In truth, I kept volunteering to read the logs.
+I live in Newcastle (Newy), NSW. I started work in 2000, and since 2009 I've been the person who gets called when two systems refuse to talk to each other: trains, banks and government, mostly. I'd love to say that was a career plan. In truth, I kept volunteering to read the logs.
 
 These days I work on cloud platforms. One question keeps coming up in design reviews. If we agree on a rule today, how will the engineer on call know when something breaks it?
 
@@ -52,10 +52,14 @@ Terraform spotted the change. The check against the deployed namespace told me *
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career along one line: 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now still reading logs, across cloud, integration and AI.">
+  <img src="assets/career-light.svg" width="100%" alt="Career in two rows, working since 2000: 2001 manufacturing systems analyst for planning, payroll and quality; 2005 consulting Java developer on credit, tills and student records; 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now still reading logs, across cloud, integration and AI.">
 </picture>
 
-I started in 2009 as an integration developer on rail fleet maintenance. In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I work across cloud, integration and AI, where the logs are longer. Along the way I learnt that every integration is easy until the second system joins.
+I started work in 2000 with a new computer science degree. By 2001 I was looking after a manufacturer's systems: planning, payroll, maintenance and quality. From 2005 I was a consultant, writing Java for things like bank credit, shop tills and student records.
+
+In 2009 a rail fleet maintenance project hired me as an integration developer. I had no integration experience. They liked my Java, and a week later I was building message flows. After a detour as a systems analyst in 2011, I was back on trains by 2013.
+
+In 2016 I worked on real-time payments for Australia's New Payments Platform (NPP), and in 2018 on government justice integration and on trains that send telemetry to the cloud. From 2022 I led enterprise integration across 240+ integrations. Now I work across cloud, integration and AI, where the logs are longer. Along the way I learnt that every integration is easy until the second system joins.
 
 ## Certifications
 
