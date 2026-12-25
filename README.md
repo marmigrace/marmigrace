@@ -57,11 +57,11 @@ It's the rule I work to: **AI drafts, code decides, and I'm the human in the loo
 
 **Then came code.** At **Accenture** I wrote Java for a credit system at **İşbank** in Turkey and the tills at **O'Reilly Auto Parts** in the US, and built prescription reports for **Walgreens**. Later I led a team building a student records system. Consulting clients over the years have also included the **US Postal Service** and **DB Cargo**.
 
-**Then a train.** In 2009 **Logica**, now part of CGI, hired me for my Java and put me on a rail project as an integration developer, with zero integration experience. A week later I had built and tested my first message flow. Six months later I was discussing the design with the architects, and they kept letting me. The team had been more than 70 people. I was one of five kept on to take the system to production. The feedback had been good. It also helped that I knew where the logs were.
+**Then a train.** In 2009 **Logica**, now part of CGI, hired me for my Java and put me on Sydney's **Waratah** train project as an integration developer, with zero integration experience. A week later I had built and tested my first message flow. Six months later I was discussing the design with the architects, and they kept letting me. The team had been more than 70 people. I was one of five kept on to take the system to production. The feedback had been good. It also helped that I knew where the logs were.
 
 **Then money.** I led systems analysis on projects for the **Asian Development Bank**. At the **Reserve Bank of Australia** I worked on the New Payments Platform, which moves money between Australian banks in real time, and I stayed with that platform through its go-live.
 
-**Then more trains.** At **Downer** I worked on getting trains to report on their own doors, traction and air conditioning, and designed a simulator so we could test the connection without borrowing a train.
+**Then more trains.** At **Downer** I worked on integration for major rail projects: Waratah again, Victoria's **High Capacity Metro Trains** and **Warrnambool Line Upgrade**, and the winning bid for the **Queensland Train Manufacturing Program**. I helped get trains to report on their own doors, traction and air conditioning, and designed a simulator so we could test the connection without borrowing a train.
 
 **Then the whole platform.** At **Pacific National** I was Integration Principal and owned the enterprise integration platform. That meant:
 
