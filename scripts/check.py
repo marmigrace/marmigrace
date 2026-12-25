@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # (name, command, file that must exist first, or None). Filled in per repository.
 PROJECT = [
-    ("Certifications banner is current", [sys.executable, "scripts/render_certifications.py", "--check"], "data/certifications.json"),
+    ("Certifications block is current", [sys.executable, "scripts/render_certifications.py", "--check"], "data/certifications.json"),
 ]
 
 MD_LINK = re.compile(r"\]\(\s*<?([^)\s>]+)>?(?:\s+\"[^\"]*\")?\s*\)")

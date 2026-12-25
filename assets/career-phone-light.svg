@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="972" viewBox="0 0 600 972" role="img" aria-labelledby="title desc">
+<title id="title">Career path</title>
+<desc id="desc">Career since 2000: 2001 manufacturing systems analyst; 2005 Accenture, Java developer; 2009 Logica (now CGI), first integration role, on a rail project; 2013 Downer, integration specialist; 2016 Reserve Bank of Australia, real-time payments; 2018 Downer, trains that send data to the cloud; 2022 Pacific National, Integration Principal; now, still reading logs.</desc>
+<clipPath id="frame"><rect width="600" height="972" rx="20"/></clipPath>
+<g clip-path="url(#frame)"><rect width="600" height="972" fill="#F5F7F9"/><rect width="504" height="6" fill="#2B6A8F"/><rect x="504" width="96" height="6" fill="#C4512F"/>
+<text x="40" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="1.5" text-anchor="start" fill="#2B6A8F">SINCE 2000</text>
+<path d="M56 112V884" stroke="#C9D1D9" stroke-width="10"/>
+<path d="M56 112V884" stroke="#C9D1D9" stroke-width="24" stroke-dasharray="3 21"/>
+<path d="M56 112V884" stroke="#2B6A8F" stroke-width="3"/>
+<circle cx="56" cy="112" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/><circle cx="56" cy="112" r="6" fill="#2B6A8F"/>
+<text x="100" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#2B6A8F">2001 · MANUFACTURING</text>
+<text x="100" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Systems analyst</text>
+<text x="100" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">planning, payroll, quality</text>
+<circle cx="56" cy="222" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/><circle cx="56" cy="222" r="6" fill="#2B6A8F"/>
+<text x="100" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#2B6A8F">2005 · ACCENTURE</text>
+<text x="100" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Java developer</text>
+<text x="100" y="285" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">credit, tills</text>
+<circle cx="56" cy="332" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/><circle cx="56" cy="332" r="6" fill="#2B6A8F"/>
+<text x="100" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#2B6A8F">2009 · LOGICA (CGI)</text>
+<text x="100" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Integration, day one</text>
+<text x="100" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">rail, zero experience</text>
+<circle cx="56" cy="442" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/><circle cx="56" cy="442" r="6" fill="#2B6A8F"/>
+<text x="100" y="444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#2B6A8F">2013 · DOWNER</text>
+<text x="100" y="476" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Integration specialist</text>
+<text x="100" y="505" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">fleet maintenance</text>
+<circle cx="56" cy="552" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/><circle cx="56" cy="552" r="6" fill="#2B6A8F"/>
+<text x="100" y="554" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#2B6A8F">2016 · RESERVE BANK</text>
+<text x="100" y="586" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Real-time money</text>
+<text x="100" y="615" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">New Payments Platform</text>
+<circle cx="56" cy="662" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/><circle cx="56" cy="662" r="6" fill="#2B6A8F"/>
+<text x="100" y="664" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#2B6A8F">2018 · DOWNER</text>
+<text x="100" y="696" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Trains that talk</text>
+<text x="100" y="725" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">to the cloud</text>
+<circle cx="56" cy="772" r="16" fill="#FFFFFF" stroke="#2B6A8F" stroke-width="4"/><circle cx="56" cy="772" r="6" fill="#2B6A8F"/>
+<text x="100" y="774" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#2B6A8F">2022 · PACIFIC NATIONAL</text>
+<text x="100" y="806" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Integration Principal</text>
+<text x="100" y="835" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">platform owner</text>
+<circle cx="56" cy="882" r="16" fill="#FFFFFF" stroke="#C4512F" stroke-width="4"/><circle cx="56" cy="882" r="6" fill="#C4512F"/>
+<text x="100" y="884" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="0.5" text-anchor="start" fill="#A8441F">NOW</text>
+<text x="100" y="916" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#14202B">Still reading logs</text>
+<text x="100" y="945" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#5B6773">cloud, integration, AI</text>
+</g>
+<rect x="0.5" y="0.5" width="599" height="971" rx="19.5" fill="none" stroke="#D0D7DE"/>
+</svg>
