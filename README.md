@@ -121,6 +121,10 @@ They matter even more with AI. AI is a tool, and it's only as good as what you g
 
 <!-- certifications:end -->
 
+**Planned next, not earned yet:** PRINCE2 Foundation and Practitioner, AI governance (AIGP), risk management (ISO 31000), and FinOps Certified: AI Value and Technology Value.
+
+AI tools change quickly. How to run a project, manage a risk, govern a decision and account for the money changes much more slowly. That's the foundation I'm building on.
+
 ## Why I do this
 
 English isn't my first language, and essays were never my strongest subject. I can stare at a blank page and second-guess every word on it, including the ones I haven't written yet.
