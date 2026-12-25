@@ -117,6 +117,14 @@ The [Forward-Deployed AI Lab](https://github.com/marmigrace/fdai-portfolio) is n
 
 <!-- certifications:end -->
 
+## Why I do this
+
+English isn't my first language, and essays were never my strongest subject. I can stare at a blank page and second-guess every word on it, including the ones I haven't written yet.
+
+Code is kinder. It runs or it doesn't, and only the compiler complains about my grammar.
+
+So this is my alter ego. No ivory tower, just me building the thing instead of writing about it. AI helps with the English. The ideas, the decisions and the dogs are mine.
+
 ## Outside work
 
 I build Lego, take golf lessons (results pending) and live in Newcastle by choice. Two dachshunds, Yuki and Obie, run code review. Their approval process is mostly snacks.
