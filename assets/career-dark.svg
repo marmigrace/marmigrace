@@ -72,9 +72,9 @@
 <text x="892" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#6CB4DE">2022 · ENTERPRISE</text>
 <text x="892" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Integration lead</text>
 <text x="892" y="220" text-anchor="middle" font-size="18" fill="#9AA8B5">240+ integrations</text>
-<circle cx="1087" cy="112" r="16" fill="#132231" stroke="#5CC497" stroke-width="4"/>
-<circle cx="1087" cy="112" r="6" fill="#5CC497"/>
-<text x="1087" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#5CC497">NOW</text>
+<circle cx="1087" cy="112" r="16" fill="#132231" stroke="#6CB4DE" stroke-width="4"/>
+<circle cx="1087" cy="112" r="6" fill="#6CB4DE"/>
+<text x="1087" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1" fill="#6CB4DE">NOW</text>
 <text x="1087" y="194" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Systems Architect</text>
 <text x="1087" y="220" text-anchor="middle" font-size="18" fill="#9AA8B5">cloud, integration, AI</text>
 </g>
