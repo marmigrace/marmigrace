@@ -13,7 +13,7 @@ My work is integration: setting the strategy, designing the platform, leading de
 
 I've worked in IT for more than 20 years, including at **Accenture**, **Logica** (now CGI), **Downer**, the **Reserve Bank of Australia** and **Pacific National**, where I was Integration Principal. I started in integration in 2009, and it has taken me through trains, payments and government systems.
 
-One platform I looked after needed a restart at least once a week. I redesigned the parts that jammed, and taught it to notice when it was stuck and restart itself. **Incidents fell by 95 percent.** Nobody misses the restarts.
+Earlier in my career, one platform I looked after needed a restart at least once a week. I redesigned the parts that jammed, and taught it to notice when it was stuck and restart itself. **Incidents fell by 95 percent.** Nobody misses the restarts.
 
 **Status:** Active. I build cloud and AI projects with Azure, Terraform, GitHub Actions and Python, and publish the code and test results here.
 
@@ -61,7 +61,15 @@ It's the rule I work to: **AI drafts, code decides, and I'm the human in the loo
 
 **Then money.** I led systems analysis on projects for the **Asian Development Bank**. At the **Reserve Bank of Australia** I worked on the New Payments Platform, which moves money between Australian banks in real time, and I stayed with that platform through its go-live.
 
-**Then more trains.** At **Downer** I worked on getting trains to report on their own doors, traction and air conditioning, and designed a simulator so we could test the connection without borrowing a train. At **Pacific National** I was Integration Principal and owned the enterprise integration platform. I set the strategy, led delivery and support, and mentored the engineers.
+**Then more trains.** At **Downer** I worked on getting trains to report on their own doors, traction and air conditioning, and designed a simulator so we could test the connection without borrowing a train.
+
+**Then the whole platform.** At **Pacific National** I was Integration Principal and owned the enterprise integration platform. That meant:
+
+- setting the integration strategy and starting an Integration Centre of Excellence
+- replacing legacy platforms with APIs and events, across finance, maintenance, rostering and live telemetry
+- building in auto-healing, so the platform could recover by itself
+- giving teams self-service, so they didn't have to wait for mine
+- leading design, build, release, operations and incident response, and mentoring the engineers
 
 A factory, a bank and a train turn out to have the same problem. Two things need to talk, and each is sure the other one is broken. Every integration is easy until the second system joins.
 
