@@ -2,7 +2,7 @@
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
   <source media="(max-width: 1011px)" srcset="assets/hero-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, integration, cloud and AI, Newcastle NSW. I untangle systems that weren't meant to talk, then write the checks that catch me out. AI drafts, code decides, a person signs. With a drawn portrait of Marmi.">
+  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, integration, cloud and AI, Newcastle NSW. I untangle systems that weren't meant to talk, then write the checks that catch me out. AI drafts, code decides, and Marmi is the human in the loop. With a drawn portrait of Marmi.">
 </picture>
 
 # Hi, I'm Marmi
@@ -41,7 +41,7 @@ I put it back. Terraform reported no changes, the check passed, and I had been c
 
 That's [Azure Architecture as Code](https://github.com/marmigrace/az-aac): the decision, the code that carries it out and the evidence, kept together in Git. [Coverage varies by service](https://github.com/marmigrace/az-aac/blob/main/COVERAGE.md).
 
-It's the rule I work to: **AI drafts, code decides, a person signs.** Often that person is me, which takes some of the grandeur out of it.
+It's the rule I work to: **AI drafts, code decides, and I'm the human in the loop.** I'm also the only part of the process that needs coffee.
 
 ## What I do
 
