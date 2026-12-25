@@ -55,7 +55,7 @@ Terraform spotted the change. The check against the deployed namespace told me *
   <img src="assets/career-light.svg" width="100%" alt="Career in two rows, working since 2000: 2001 manufacturing systems analyst for planning, payroll and quality; 2005 consulting Java developer on credit, tills and student records; 2009 rail integration developer; 2016 payments, Australia's real-time NPP; 2018 government justice integration; 2018 rail IoT and cloud telemetry; 2022 enterprise integration lead for 240+ integrations; now still reading logs, across cloud, integration and AI.">
 </picture>
 
-I started work in 2000 with a new computer science degree. By 2001 I was looking after a manufacturer's systems: planning, payroll, maintenance and quality. From 2005 I was a consultant, writing Java for things like bank credit, shop tills and student records.
+I started work in 2000 as a graduate student assistant at my old university, while doing my master's. I'd just finished a computer science degree there and clearly hadn't had enough exams. By 2001 I was looking after a manufacturer's systems: planning, payroll, maintenance and quality. From 2005 I was a consultant, writing Java for things like bank credit, shop tills and student records.
 
 In 2009 a rail fleet maintenance project hired me as an integration developer. I had no integration experience. They liked my Java, and a week later I was building message flows. After a detour as a systems analyst in 2011, I was back on trains by 2013.
 
