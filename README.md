@@ -95,6 +95,10 @@ The [Forward-Deployed AI Lab](https://github.com/marmigrace/fdai-portfolio) is n
 
 ## Certifications
 
+My certifications are my Swiss army knife. Each one strengthens the foundation, and I bring out the one the job needs.
+
+They matter even more with AI. AI is a tool, and it's only as good as what you ground it on. I choose that by the deliverable: TOGAF for an architecture, FinOps for a cost model, ISO 27001 for a security review. Knowing the framework also helps me spot when the answer is wrong.
+
 13 earned between November 2025 and September 2026: **TOGAF** (including Applied Practitioner), **FinOps**, **ISO 27001**, **ITIL 4**, **Scrum**, and **Microsoft** fundamentals in Azure, AI, data and security. 12 of the 13 badges link to the proof.
 
 <!-- certifications:start -->
