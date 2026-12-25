@@ -53,7 +53,7 @@ It's the rule I work to: **AI drafts, code decides, and I'm the human in the loo
 
 ## How I got here
 
-**It started in a factory.** I studied computer science in Iligan City, in the southern Philippines, and finished in 2000. My early jobs were at **Maxim**, a semiconductor company, and at a manufacturer, where I looked after the planning, payroll, maintenance and quality systems. Payroll teaches you early that "mostly works" isn't a status.
+**It started in a factory.** I studied computer science in Iligan City, in the southern Philippines. My early jobs were at **Maxim**, a semiconductor company, and at a manufacturer, where I looked after the planning, payroll, maintenance and quality systems. Payroll teaches you early that "mostly works" isn't a status.
 
 **Then came code.** At **Accenture** I wrote Java for a credit system at **İşbank** in Turkey and the tills at **O'Reilly Auto Parts** in the US, and built prescription reports for **Walgreens**. Later I led a team building a student records system. Consulting clients over the years have also included the **US Postal Service** and **DB Cargo**.
 
@@ -77,7 +77,7 @@ A factory, a bank and a train turn out to have the same problem. Two things need
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/career-phone-dark.svg">
   <source media="(max-width: 1011px)" srcset="assets/career-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career timeline. 2001, manufacturing: systems analyst. 2005, Accenture: Java developer. 2009, Logica (now CGI): first integration role, on a rail project. 2013, Downer: integration specialist. 2016, Reserve Bank of Australia: New Payments Platform. 2018, Downer: trains that send data to the cloud. 2022, Pacific National: Integration Principal and platform owner. Now: cloud, integration and AI.">
+  <img src="assets/career-light.svg" width="100%" alt="Career timeline. Manufacturing: systems analyst. Accenture: Java developer. 2009, Logica (now CGI): first integration role, on a rail project. 2013, Downer: integration specialist. 2016, Reserve Bank of Australia: New Payments Platform. 2018, Downer: trains that send data to the cloud. 2022, Pacific National: Integration Principal and platform owner. Now: cloud, integration and AI.">
 </picture>
 
 ## What I'm building now

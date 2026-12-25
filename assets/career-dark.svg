@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="416" viewBox="0 0 1200 416" role="img" aria-labelledby="title desc">
 <title id="title">Career path</title>
-<desc id="desc">Career timeline: 2001 manufacturing systems analyst; 2005 Accenture, Java developer; 2009 Logica (now CGI), first integration role, on a rail project; 2013 Downer, integration specialist; 2016 Reserve Bank of Australia, real-time payments; 2018 Downer, trains that send data to the cloud; 2022 Pacific National, Integration Principal; now, cloud and AI, built on integration.</desc>
+<desc id="desc">Career timeline: manufacturing, systems analyst; Accenture, Java developer; 2009 Logica (now CGI), first integration role, on a rail project; 2013 Downer, integration specialist; 2016 Reserve Bank of Australia, real-time payments; 2018 Downer, trains that send data to the cloud; 2022 Pacific National, Integration Principal; now, cloud and AI, built on integration.</desc>
 <clipPath id="frame"><rect width="1200" height="416" rx="20"/></clipPath>
 <g clip-path="url(#frame)"><rect width="1200" height="416" fill="#0F1923"/><rect width="1104" height="6" fill="#6CB4DE"/><rect x="1104" width="96" height="6" fill="#F4A261"/>
 <text x="64" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="1.5" text-anchor="start" fill="#6CB4DE">20+ YEARS: SYSTEMS → CODE → INTEGRATION → CLOUD → AI</text>
@@ -8,11 +8,11 @@
 <path d="M168 114H1200" stroke="#3A5266" stroke-width="22" stroke-dasharray="3 21"/>
 <path d="M168 114H1200" stroke="#6CB4DE" stroke-width="3"/>
 <circle cx="168" cy="114" r="16" fill="#15222E" stroke="#6CB4DE" stroke-width="4"/><circle cx="168" cy="114" r="6" fill="#6CB4DE"/>
-<text x="168" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.5" text-anchor="middle" fill="#6CB4DE">2001 · MANUFACTURING</text>
+<text x="168" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.5" text-anchor="middle" fill="#6CB4DE">MANUFACTURING</text>
 <text x="168" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#E6EDF3">Systems analyst</text>
 <text x="168" y="221" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#9FB0BF">planning, payroll, quality</text>
 <circle cx="456" cy="114" r="16" fill="#15222E" stroke="#6CB4DE" stroke-width="4"/><circle cx="456" cy="114" r="6" fill="#6CB4DE"/>
-<text x="456" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.5" text-anchor="middle" fill="#6CB4DE">2005 · ACCENTURE</text>
+<text x="456" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="0.5" text-anchor="middle" fill="#6CB4DE">ACCENTURE</text>
 <text x="456" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#E6EDF3">Java developer</text>
 <text x="456" y="221" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#9FB0BF">credit, tills</text>
 <circle cx="744" cy="114" r="16" fill="#15222E" stroke="#6CB4DE" stroke-width="4"/><circle cx="744" cy="114" r="6" fill="#6CB4DE"/>
