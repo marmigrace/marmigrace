@@ -3,8 +3,8 @@
     python3 scripts/render_certifications.py          # updates the block
     python3 scripts/render_certifications.py --check  # exits 1 if it is out of date
 
-The block sits between the certifications markers: the issuer badges, then
-the full list folded away. Every badge has alt text and, where a public page confirms the credential, a link to it.
+The block sits between the certifications markers. Every badge has alt text and,
+where a public page confirms the credential, a link to it.
 """
 import json
 import sys
@@ -27,17 +27,10 @@ def badge(item):
     return f'<a href="{item["verify_url"]}">{img}</a>' if item["verify_url"] else img
 
 
-def line(item):
-    name, rest = item["full"], describe(item)[len(item["full"]):]
-    return f'- [{name}]({item["verify_url"]}){rest}' if item["verify_url"] else f"- {name}{rest} (listed on my professional profile)"
-
-
 def block(data):
     items = [i for group in data["groups"] for i in group["items"]]
-    linked = sum(1 for i in items if i.get("verify_url"))
-    lines = [START, "", "<p>"] + [f"  {badge(i)}" for i in items] + ["</p>", ""]
-    lines += ["<details>", f"<summary>All {len(items)} by name, {linked} with links to check them</summary>", ""]
-    return "\n".join(lines + [line(i) for i in items] + ["", "</details>", "", END])
+    lines = [START, "", "<p>"] + [f"  {badge(i)}" for i in items] + ["</p>", "", END]
+    return "\n".join(lines)
 
 
 def main():
