@@ -1,5 +1,5 @@
 {
-  "note": "Certifications Marmi holds. Add one entry and run python3 scripts/render_certifications.py. verify_url is a public page that shows the credential; null means the README says it is listed on the professional profile. badge is the issuer's badge image and is required.",
+  "note": "Certifications Marmi holds. Add one entry and run python3 scripts/render_certifications.py. verify_url is a public page that shows the credential; null means the badge has no link. badge is the issuer's badge image and is required.",
   "groups": [
     {
       "name": "Architecture",
@@ -124,7 +124,7 @@
           "issuer": "Scrum Alliance",
           "issued": "2026-01",
           "id": "2161995",
-          "verify_url": null,
+          "verify_url": "https://certification.scrumalliance.org/accounts/1808169-marmi-richardson/certifications/2161995-csm",
           "badge": "assets/badges/csm.png"
         },
         {

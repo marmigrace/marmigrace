@@ -99,7 +99,7 @@ My certifications are my Swiss army knife. Each one strengthens the foundation, 
 
 They matter even more with AI. AI is a tool, and it's only as good as what you ground it on. I choose that by the deliverable: TOGAF for an architecture, FinOps for a cost model, ISO 27001 for a security review. Knowing the framework also helps me spot when the answer is wrong.
 
-13 earned between November 2025 and September 2026: **TOGAF** (including Applied Practitioner), **FinOps**, **ISO 27001**, **ITIL 4**, **Scrum**, and **Microsoft** fundamentals in Azure, AI, data and security. 12 of the 13 badges link to the proof.
+13 earned between November 2025 and September 2026: **TOGAF** (including Applied Practitioner), **FinOps**, **ISO 27001**, **ITIL 4**, **Scrum**, and **Microsoft** fundamentals in Azure, AI, data and security. Every badge links to the proof.
 
 <!-- certifications:start -->
 
@@ -115,7 +115,7 @@ They matter even more with AI. AI is a tool, and it's only as good as what you g
   <a href="https://verify.skilljar.com/c/6xxkr8vf9whd"><img src="assets/badges/finops-focus-analyst.png" width="72" alt="FinOps Certified FOCUS Analyst, FinOps Foundation, Jan 2026"></a>
   <a href="https://www.credly.com/badges/80c0d652-1c22-4a4e-871a-d170a6281897"><img src="assets/badges/iso27001-foundation.png" width="72" alt="ISO/IEC 27001:2022 Foundation, PECB, Apr 2026"></a>
   <a href="https://badges.peoplecert.org/Badge/en/2/26077BF9-E715-4343-9D5E-462180AAAE4E"><img src="assets/badges/itil4-foundation.png" width="72" alt="ITIL 4 Foundation Certificate in IT Service Management, PeopleCert, Feb 2026"></a>
-  <img src="assets/badges/csm.png" width="72" alt="Certified ScrumMaster (CSM), Scrum Alliance, Jan 2026">
+  <a href="https://certification.scrumalliance.org/accounts/1808169-marmi-richardson/certifications/2161995-csm"><img src="assets/badges/csm.png" width="72" alt="Certified ScrumMaster (CSM), Scrum Alliance, Jan 2026"></a>
   <a href="https://bcert.me/sdxfyefyk"><img src="assets/badges/cspo.png" width="72" alt="Certified Scrum Product Owner (CSPO), Scrum Alliance, Feb 2026"></a>
 </p>
 
