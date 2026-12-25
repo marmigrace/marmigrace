@@ -7,13 +7,13 @@
 
 # Hi, I'm Marmi
 
-**I work out why two systems have stopped talking, get them talking again, and leave a check behind for next time.**
+**I connect systems that were never meant to talk, and I design them to keep talking.**
+
+My work is integration: setting the strategy, designing the platform, leading delivery and support, and mentoring the engineers who run it.
 
 I've worked in IT for more than 20 years, including at **Accenture**, **Logica** (now CGI), **Downer**, the **Reserve Bank of Australia** and **Pacific National**, where I was Integration Principal. I started in integration in 2009, and it has taken me through trains, payments and government systems.
 
-Logs are a system's diary, and I read them for a living. I'd love to say that was a career plan. In truth, I kept volunteering, and nobody fought me for the job.
-
-It pays off. One platform I looked after needed a restart at least once a week. I redesigned the parts that jammed and taught it to notice when it was stuck and restart itself. Incidents fell by 95 percent.
+One platform I looked after needed a restart at least once a week. I redesigned the parts that jammed, and taught it to notice when it was stuck and restart itself. **Incidents fell by 95 percent.** Nobody misses the restarts.
 
 **Status:** Active. I build cloud and AI projects with Azure, Terraform, GitHub Actions and Python, and publish the code and test results here.
 
@@ -69,7 +69,7 @@ A factory, a bank and a train turn out to have the same problem. Two things need
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/career-phone-dark.svg">
   <source media="(max-width: 1011px)" srcset="assets/career-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career timeline. 2001, manufacturing: systems analyst. 2005, Accenture: Java developer. 2009, Logica (now CGI): first integration role, on a rail project. 2013, Downer: integration specialist. 2016, Reserve Bank of Australia: New Payments Platform. 2018, Downer: trains that send data to the cloud. 2022, Pacific National: Integration Principal and platform owner. Now: still reading logs.">
+  <img src="assets/career-light.svg" width="100%" alt="Career timeline. 2001, manufacturing: systems analyst. 2005, Accenture: Java developer. 2009, Logica (now CGI): first integration role, on a rail project. 2013, Downer: integration specialist. 2016, Reserve Bank of Australia: New Payments Platform. 2018, Downer: trains that send data to the cloud. 2022, Pacific National: Integration Principal and platform owner. Now: cloud, integration and AI.">
 </picture>
 
 ## What I'm building now
@@ -109,9 +109,9 @@ The [Forward-Deployed AI Lab](https://github.com/marmigrace/fdai-portfolio) is n
 
 <!-- certifications:end -->
 
-## Who I am underneath
+## Outside work
 
-Lego, golf lessons (results pending), Newcastle by choice, and two dachshunds who run code review. Their approval process is mostly snacks.
+I build Lego, take golf lessons (results pending) and live in Newcastle by choice. Two dachshunds, Yuki and Obie, run code review. Their approval process is mostly snacks.
 
 <p align="center">
   <img src="assets/dogs/dogs-log-readers.jpg" width="640" alt="Watercolour illustration of two long-haired dachshunds with a printout that runs off a desk and across the floor: Yuki, cream with red speckles, reads it in small round glasses while Obie, black and tan, sleeps on it. AI-generated with Gemini.">
