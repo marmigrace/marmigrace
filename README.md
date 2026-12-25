@@ -2,26 +2,26 @@
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
   <source media="(max-width: 1011px)" srcset="assets/hero-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, professional log reader in Newcastle NSW. I untangle systems that weren't meant to talk, then write the checks that catch me out. AI drafts, code decides, a person signs. With a drawn portrait of Marmi.">
+  <img src="assets/hero-light.svg" width="100%" alt="Marmi Richardson, integration, cloud and AI, Newcastle NSW. I untangle systems that weren't meant to talk, then write the checks that catch me out. AI drafts, code decides, a person signs. With a drawn portrait of Marmi.">
 </picture>
 
 # Hi, I'm Marmi
 
 **I work out why two systems have stopped talking, get them talking again, and leave a check behind for next time.**
 
-I've been working since 2000, including at **Accenture**, **Logica** (now CGI), **Downer**, the **Reserve Bank of Australia** and **Pacific National**, where I was Integration Principal. I started in integration in 2009, and it has taken me through trains, payments and government systems.
+I've worked in IT for more than 20 years, including at **Accenture**, **Logica** (now CGI), **Downer**, the **Reserve Bank of Australia** and **Pacific National**, where I was Integration Principal. I started in integration in 2009, and it has taken me through trains, payments and government systems.
 
 Logs are a system's diary, and I read them for a living. I'd love to say that was a career plan. In truth, I kept volunteering, and nobody fought me for the job.
 
 It pays off. One platform I looked after needed a restart at least once a week. I redesigned the parts that jammed and taught it to notice when it was stuck and restart itself. Incidents fell by 95 percent.
 
-**Status:** Active. My public projects use Azure, Terraform, GitHub Actions and Python, and I'm learning AI in public.
+**Status:** Active. I build cloud and AI projects with Azure, Terraform, GitHub Actions and Python, and publish the code and test results here.
 
-[I broke my own rule](#i-broke-my-own-rule-on-purpose) · [What I can do](#what-i-can-do) · [How I got here](#how-i-got-here) · [The AI lab](#practising-for-the-next-thing) · [Certifications](#certifications) · [Get in touch](#get-in-touch)
+[I broke my own rule](#i-broke-my-own-rule-on-purpose) · [What I do](#what-i-do) · [How I got here](#how-i-got-here) · [What I'm building](#what-im-building-now) · [Certifications](#certifications) · [Get in touch](#get-in-touch)
 
 ## I broke my own rule on purpose
 
-I have a rule for Azure Event Hubs: no shared keys, everyone signs in with Microsoft Entra ID. I wrote the [Event Hubs standard](https://github.com/marmigrace/az-aac/blob/main/architecture/standards/event-hubs.md). I wrote the [Terraform that enforces it](https://github.com/marmigrace/az-aac/blob/main/infra/terraform/modules/integration/event-hubs/main.tf).
+I have a rule for Azure Event Hubs: no shared keys, everyone signs in with Microsoft Entra ID. I wrote the [Event Hubs standard](https://github.com/marmigrace/az-aac/blob/main/architecture/standards/event-hubs.md). I wrote the [Terraform that sets it](https://github.com/marmigrace/az-aac/blob/main/infra/terraform/modules/integration/event-hubs/main.tf).
 
 Then, in a test subscription, I ran a script that switched shared keys on, to see if anything would notice.
 
@@ -43,12 +43,12 @@ That's [Azure Architecture as Code](https://github.com/marmigrace/az-aac): the d
 
 It's the rule I work to: **AI drafts, code decides, a person signs.** Often that person is me, which takes some of the grandeur out of it.
 
-## What I can do
+## What I do
 
 - **Get systems talking.** Real-time payments, train telemetry, government agencies. My [integration patterns](https://github.com/marmigrace/fdai-enterprise-integration) assume any message can turn up twice, because it will.
 - **Work out what broke.** Then redesign the part that keeps breaking, so nobody has to restart it every week.
 - **Turn a rule into a check that can fail.** The Event Hubs story above is one.
-- **Put limits around AI.** A [document assistant](https://github.com/marmigrace/fdai-enterprise-rag) that answers with a checked quote or not at all, and an [evaluation harness](https://github.com/marmigrace/fdai-llm-evaluation) that fails the run when a mandatory check fails. Neither uses a real model yet.
+- **Put limits around AI.** A [document assistant](https://github.com/marmigrace/fdai-enterprise-rag) that answers with a checked quote or not at all, and an [evaluation harness](https://github.com/marmigrace/fdai-llm-evaluation) that fails the run when a mandatory check fails. Both use stand-in models for now.
 - **Explain the bill.** [AI FinOps](https://github.com/marmigrace/fdai-ai-finops) reports what each successful task cost, not just the total.
 - **Set standards people can run.** My [engineering standards](https://github.com/marmigrace/engineering-standards#the-repository-baseline) come with a command that checks them.
 
@@ -78,7 +78,7 @@ A factory, a bank and a train turn out to have the same problem. Two things need
 
 - 2001, manufacturing: systems analyst (planning, payroll, quality)
 - 2005, Accenture: Java developer (credit for İşbank, tills for O'Reilly Auto Parts)
-- 2009, Logica (now CGI): first integration role, on a rail project, with zero experience
+- 2009, Logica (now CGI): first integration role, on a rail project
 - 2013, Downer: integration specialist (fleet maintenance)
 - 2016, Reserve Bank of Australia: real-time payments (New Payments Platform)
 - 2018, Downer: trains that send data to the cloud
@@ -87,13 +87,13 @@ A factory, a bank and a train turn out to have the same problem. Two things need
 
 </details>
 
-## Practising for the next thing
+## What I'm building now
 
-The integration foundation is solid. With AI, I'm the one on training wheels.
+AI needs what integration always needed: clear limits, evidence, and a person who decides. So that's what I build around it.
 
 <p align="center">
   <img src="assets/practising-ai.jpg" width="640" alt="Watercolour illustration of a small round robot on stabiliser wheels carefully stacking a tower of wooden blocks on a solid stone foundation with railway tracks and cables built into it. AI-generated with Gemini.">
-  <br><sub>Solid foundation, learner on top. Illustration AI-generated with Gemini.</sub>
+  <br><sub>The robot stacks. The foundation was there first. Illustration AI-generated with Gemini.</sub>
 </p>
 
 The [Forward-Deployed AI Lab](https://github.com/marmigrace/fdai-portfolio) is nine public repositories. Each has a small working version that runs on your own computer with made-up data, and a README that says what it doesn't prove. The models are stand-ins, and none of it has run in production.
@@ -107,7 +107,7 @@ Three to start with:
 Also on the bench:
 
 - **[What-if architecture simulator](https://github.com/marmigrace/what-if-architecture-simulator#quick-start)**. Change the budget or availability target and compare two design reviews, offline.
-- **[Logikos Nexus](https://github.com/marmigrace/logikos)**. If a payments API loses a field, [which applications need to change](https://github.com/marmigrace/logikos/blob/main/examples/bank-scenario.md)? A design I'm exploring, with an invented bank.
+- **[Logikos Nexus](https://github.com/marmigrace/logikos)**. If a payments API loses a field, [which applications need to change](https://github.com/marmigrace/logikos/blob/main/examples/bank-scenario.md)? It's at design stage, with an invented bank as the example.
 - **[Visual notes](https://github.com/marmigrace/visual-notes#featured-notes)**. One-page study notes for TOGAF and FinOps, and for PRINCE2, which I'm still studying. Drawn with Gemini, because my handwriting wouldn't have helped anyone.
 
 ## Certifications
